@@ -43,11 +43,47 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "910f5819583d89f2c192e71cc40c494b8c1c2d5de4884c119ef33938c753313d"
+      "sha256": "8e4f3b3a16b4e3a64855393446c1d3022b693f9db253f3d27425c57d15847edc"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
       "sha256": "741b72abd3dcba1aab8e832302d9e6b2691886c2b69e120d7f29107160634804"
+    },
+    {
+      "path": "docs/assets/wdsr/dzen.svg",
+      "sha256": "7c8ee44812d9a72ce7cd2bef482076aea41aa1ce87535ac8f19fd4540a9979ed"
+    },
+    {
+      "path": "docs/assets/wdsr/LICENSE-CC0.txt",
+      "sha256": "9046848b63a5c92bff14e4accca80bd987e0623b74adf9226ce5198d312b79d5"
+    },
+    {
+      "path": "docs/assets/wdsr/max.svg",
+      "sha256": "635e0c5af5d149e748f2398e7d69ad44f9a7488e96fde3ab689956be73b9f369"
+    },
+    {
+      "path": "docs/assets/wdsr/rutube.svg",
+      "sha256": "5bf94d65131196296a5c46575d3a1fbdabf931872b8267c201337015f912c3d2"
+    },
+    {
+      "path": "docs/assets/wdsr/SOURCES.json",
+      "sha256": "ad6842601eb54dbc795bf3376c88435820d28856221fc302b7ef3ba2c6a6e930"
+    },
+    {
+      "path": "docs/assets/wdsr/telegram.svg",
+      "sha256": "5325137c9f3fab626c9501c123dd3eafcd4daae88b587f400faca5e45a93e2fc"
+    },
+    {
+      "path": "docs/assets/wdsr/vk.svg",
+      "sha256": "135ea7f04408aeff6382798865f5ec1accafb626be6f9ca602a6c93aac31732f"
+    },
+    {
+      "path": "docs/assets/wdsr/x.svg",
+      "sha256": "2db80201039e0f78ea34f718dcf1ee2c43be149ab122002d5ea0aea72ea2c1b3"
+    },
+    {
+      "path": "docs/assets/wdsr/youtube.svg",
+      "sha256": "70f9e17f3889c0b8a7dfab81e920263c3c39d3b19197970b12a04e545232569f"
     },
     {
       "path": "docs/DATABASE.md",
@@ -59,11 +95,11 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "12ec46cc9480bd83d3d0193230f8113d02336b92e1a2d405ee60bfe541a78fe0"
+      "sha256": "f2778da158cd2865ca44652f1834db1b7a6ccae51d123dfe6b46287c2d609ac5"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "8139878b2506cda4e3b32d7de7331e6e39274c6f93423f09097e0938163eda3f"
+      "sha256": "9799674ebddd8bae74d7786d7a6a8addf7fc4e269a76b8cffd2e0928e1cb16d3"
     },
     {
       "path": "docs/INDEX.md",
@@ -99,11 +135,11 @@
     },
     {
       "path": "NOTICE",
-      "sha256": "a6112238a2d69921256942ab6f8eefe937f72b4adcb1b6ebd4e1b3070c20218e"
+      "sha256": "381ce216607d7943e9f8a3529a54885e3766c0e088513673efbe377d6cafcc14"
     },
     {
       "path": "README.md",
-      "sha256": "328613ec8776e5a41618039b403000cbd406a6d8fbf8c3680c7d116b4891f35e"
+      "sha256": "8d8ebd8e253389b0962a6f6a9ad7f825b7b4f48521dafc28e859d3d693872dc7"
     },
     {
       "path": "VERSION",

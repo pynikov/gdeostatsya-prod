@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **547**. Каталогов без корня: **25**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **556**. Каталогов без корня: **26**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -61,6 +61,15 @@
 <tr><td><a href="../docs/assets/technology-logos/mysql.svg"><code>docs/assets/technology-logos/mysql.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/nginx.svg"><code>docs/assets/technology-logos/nginx.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/php.svg"><code>docs/assets/technology-logos/php.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/dzen.svg"><code>docs/assets/wdsr/dzen.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/max.svg"><code>docs/assets/wdsr/max.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/rutube.svg"><code>docs/assets/wdsr/rutube.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/telegram.svg"><code>docs/assets/wdsr/telegram.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/vk.svg"><code>docs/assets/wdsr/vk.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/x.svg"><code>docs/assets/wdsr/x.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/wdsr/youtube.svg"><code>docs/assets/wdsr/youtube.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/licenses/SOURCES.json"><code>docs/licenses/SOURCES.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/licenses/inter-OFL.txt"><code>docs/licenses/inter-OFL.txt</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/licenses/manrope-OFL.txt"><code>docs/licenses/manrope-OFL.txt</code></a></td><td>Документация</td></tr>
