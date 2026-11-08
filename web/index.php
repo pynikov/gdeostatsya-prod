@@ -1,4 +1,5 @@
 <?php
+header('X-Robots-Tag: index, follow, max-image-preview:large');
 require_once __DIR__ . '/includes/config.php';
 $pdo=getDBConnection();
 $publicStats=$pdo->query("SELECT COUNT(*) properties,COUNT(DISTINCT city) cities FROM properties WHERE status='active'")->fetch();

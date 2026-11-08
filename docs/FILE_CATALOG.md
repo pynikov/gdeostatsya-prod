@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **545**. Каталогов без корня: **25**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **547**. Каталогов без корня: **25**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -132,6 +132,7 @@
 <tr><td><a href="../web/api/reviews.php"><code>web/api/reviews.php</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/api/settings.php"><code>web/api/settings.php</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/chat.php"><code>web/chat.php</code></a></td><td>Веб-приложение</td></tr>
+<tr><td><a href="../web/css/demo-presentation.css"><code>web/css/demo-presentation.css</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/css/demo-rail.css"><code>web/css/demo-rail.css</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/css/favorite-btn-fix.css"><code>web/css/favorite-btn-fix.css</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/css/fonts/1b08e7fc267a5c7e1d614100.woff2"><code>web/css/fonts/1b08e7fc267a5c7e1d614100.woff2</code></a></td><td>Веб-приложение</td></tr>
@@ -511,6 +512,7 @@
 <tr><td><a href="../web/index.php"><code>web/index.php</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/js/block-completion.js"><code>web/js/block-completion.js</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/js/block9-validation.js"><code>web/js/block9-validation.js</code></a></td><td>Веб-приложение</td></tr>
+<tr><td><a href="../web/js/demo-presentation.js"><code>web/js/demo-presentation.js</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/js/demo-rail.js"><code>web/js/demo-rail.js</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/js/favorites.js"><code>web/js/favorites.js</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/js/portfolio-demo.js"><code>web/js/portfolio-demo.js</code></a></td><td>Веб-приложение</td></tr>

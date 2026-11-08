@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 545,
+  "files_count": 547,
   "directories_count_excluding_root": 25,
   "files": [
     {
@@ -518,6 +518,10 @@
     },
     {
       "path": "web/chat.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/css/demo-presentation.css",
       "category": "Веб-приложение"
     },
     {
@@ -2037,6 +2041,10 @@
       "category": "Веб-приложение"
     },
     {
+      "path": "web/js/demo-presentation.js",
+      "category": "Веб-приложение"
+    },
+    {
       "path": "web/js/demo-rail.js",
       "category": "Веб-приложение"
     },
@@ -2190,7 +2198,7 @@
       "path": ".",
       "direct_files": 9,
       "direct_directories": 7,
-      "recursive_files": 545
+      "recursive_files": 547
     },
     {
       "path": ".github",
@@ -2262,7 +2270,7 @@
       "path": "web",
       "direct_files": 13,
       "direct_directories": 10,
-      "recursive_files": 429
+      "recursive_files": 431
     },
     {
       "path": "web/admin",
@@ -2278,9 +2286,9 @@
     },
     {
       "path": "web/css",
-      "direct_files": 11,
+      "direct_files": 12,
       "direct_directories": 1,
-      "recursive_files": 24
+      "recursive_files": 25
     },
     {
       "path": "web/css/fonts",
@@ -2320,9 +2328,9 @@
     },
     {
       "path": "web/js",
-      "direct_files": 10,
+      "direct_files": 11,
       "direct_directories": 0,
-      "recursive_files": 10
+      "recursive_files": 11
     },
     {
       "path": "web/owners",

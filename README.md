@@ -128,9 +128,9 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура ГдеОстаться: 545 файлов, 25 каталогов без корня">
+<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура ГдеОстаться: 547 файлов, 25 каталогов без корня">
 
-**Состав выпуска:** 545 файлов и 25 каталогов без корня. Корень показан отдельной строкой реестра.
+**Состав выпуска:** 547 файлов и 25 каталогов без корня. Корень показан отдельной строкой реестра.
 
 <details>
 <summary><strong>📂 Все каталоги · 25 каталогов и корень</strong></summary>
@@ -151,14 +151,14 @@
 <tr><td><code>web</code></td><td>13</td><td>10</td></tr>
 <tr><td><code>web/admin</code></td><td>2</td><td>0</td></tr>
 <tr><td><code>web/api</code></td><td>8</td><td>0</td></tr>
-<tr><td><code>web/css</code></td><td>11</td><td>1</td></tr>
+<tr><td><code>web/css</code></td><td>12</td><td>1</td></tr>
 <tr><td><code>web/css/fonts</code></td><td>13</td><td>0</td></tr>
 <tr><td><code>web/guests</code></td><td>0</td><td>1</td></tr>
 <tr><td><code>web/guests/modules</code></td><td>1</td><td>0</td></tr>
 <tr><td><code>web/icons</code></td><td>1</td><td>0</td></tr>
 <tr><td><code>web/images</code></td><td>338</td><td>0</td></tr>
 <tr><td><code>web/includes</code></td><td>9</td><td>0</td></tr>
-<tr><td><code>web/js</code></td><td>10</td><td>0</td></tr>
+<tr><td><code>web/js</code></td><td>11</td><td>0</td></tr>
 <tr><td><code>web/owners</code></td><td>0</td><td>1</td></tr>
 <tr><td><code>web/owners/modules</code></td><td>8</td><td>0</td></tr>
 <tr><td><code>web/pages</code></td><td>15</td><td>0</td></tr>
