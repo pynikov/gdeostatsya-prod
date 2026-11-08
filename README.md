@@ -8,9 +8,9 @@
 ### Разделы
 
 <table width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура комплекса</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты пользователей</strong></a></td><td align="center" width="250"><a href="#administration">🔐<br><strong>Административный раздел</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии разработки</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td><td align="center" width="250"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты</strong></a></td><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
 </table>
 
 ---
