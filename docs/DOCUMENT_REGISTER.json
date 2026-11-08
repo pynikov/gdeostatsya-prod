@@ -19,7 +19,7 @@
     },
     {
       "path": "docs/API.md",
-      "sha256": "70db2cf6a42f14de94e291d7495b2cb065cff710fc4f0283d0db516a4a105aed"
+      "sha256": "0d98dd9d696896f8c8b7a11b879c9faa5187481fb4a0055ec37716a0cb6b4b38"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -43,7 +43,7 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "4d2a63f7a2da59768ec7b5adcd513e910297a1c02df8efeeaf0cafbd65f4bbc1"
+      "sha256": "5532cbb53f10164870f506df62822e332a8e84a1a1f35fca7d6f527c69f3eebc"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -59,11 +59,11 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "957cb022661a84a948a976b36f3ee404d7cb2cff8a24f15fefa3d6a534382ca2"
+      "sha256": "132fead67d7524725e2e8e50d82cb018763aae7d05aa627d2b39d3045fda8371"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "0ca60054b5ad9e51b399612046a2520ee1aadf2b29505b8215ad57cf6a23dc60"
+      "sha256": "33ba998dd5edc38fe8b1e5bd7983646a628f3bd0c1048da9b120effbdcbb1539"
     },
     {
       "path": "docs/INDEX.md",
@@ -71,7 +71,7 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "sha256": "768b5edd5d7add2aafce458af803e03c9537d982e74989399cbb7e97b52e531d"
+      "sha256": "e97a89f783685aa3a20fa40037cc26786b3fd429e6e2eb59c149cb070cfa1578"
     },
     {
       "path": "docs/OBJECT_FIELDS.md",
@@ -83,7 +83,7 @@
     },
     {
       "path": "docs/SCREENSHOTS.md",
-      "sha256": "b42eda04e6790f93fa3f2609934b11fa6d46f77bdaf9ac6932ba9a25f9a04c4e"
+      "sha256": "a8a97dee6213891b4597ed22606cf7fd025cb2936df8460e0fa768d65f72510e"
     },
     {
       "path": "docs/SOURCE_COMPONENTS.md",
@@ -103,7 +103,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "a50237d7dc6cf9283d86a0dc5ebb540f7d00389508dd3f530bfcb125e34abee2"
+      "sha256": "74edb728ea1168a9a7f90f15056a08962f0ac39584dc4d8d146e4b38f04a4c1d"
     },
     {
       "path": "VERSION",

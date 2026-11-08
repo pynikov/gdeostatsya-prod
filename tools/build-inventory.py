@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Обновляет полный реестр состава выпуска из списка файлов Git."""
 from pathlib import Path
-import json,subprocess,hashlib,html
+import json,subprocess,hashlib,html,re
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/REPOSITORY_INVENTORY.json'
 DOC=ROOT/'docs/FILE_CATALOG.md'
@@ -41,4 +41,17 @@ write(DOC,body+'</tbody></table>\n')
 body='# Полный каталог папок\n\nПрямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.\n\n<table width="100%"><thead><tr><th width="550">Каталог</th><th width="150">Файлов напрямую</th><th width="150">Подкаталогов напрямую</th><th width="150">Файлов рекурсивно</th></tr></thead><tbody>\n'
 for row in rows:body+='<tr><td><code>'+html.escape(row['path'])+'</code></td><td>'+str(row['direct_files'])+'</td><td>'+str(row['direct_directories'])+'</td><td>'+str(row['recursive_files'])+'</td></tr>\n'
 write(DIRECTORIES,body+'</tbody></table>\n')
+def file_label(n):return 'файл' if n%10==1 and n%100!=11 else ('файла' if n%10 in [2,3,4] and n%100 not in [12,13,14] else 'файлов')
+readme=(ROOT/'README.md').read_text(encoding='utf8')
+start=readme.index('<a id="structure"></a>');end=readme.index('<a id="public"></a>',start)
+section=readme[start:end]
+count=str(len(paths))+' '+file_label(len(paths));directory_count=str(len(dirs)-1)
+section=re.sub(r'(Структура ГдеОстаться: )\d+ [^,]+, \d+ каталогов',lambda m:m[1]+count+', '+directory_count+' каталогов',section)
+section=re.sub(r'(\*\*Состав выпуска:\*\* )\d+ \S+ и \d+ каталогов',lambda m:m[1]+count+' и '+directory_count+' каталогов',section)
+section=re.sub(r'(📂 Все каталоги · )\d+ каталогов',lambda m:m[1]+directory_count+' каталогов',section)
+compact='<table width="100%"><thead><tr><th width="650">Каталог</th><th width="175">Файлов напрямую</th><th width="175">Подкаталогов напрямую</th></tr></thead><tbody>\n'
+for row in rows:compact+='<tr><td><code>'+html.escape(row['path'])+'</code></td><td>'+str(row['direct_files'])+'</td><td>'+str(row['direct_directories'])+'</td></tr>\n'
+compact+='</tbody></table>'
+section=re.sub(r'<table\b.*?</table>',lambda m:compact,section,count=1,flags=re.S)
+write(ROOT/'README.md',readme[:start]+section+readme[end:])
 print(json.dumps({'files':len(paths),'directories':len(dirs)-1},ensure_ascii=False))

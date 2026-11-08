@@ -28,6 +28,8 @@ jobs:
         run: find web tools -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Синтаксис JavaScript
         run: find web/js -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Канонические адреса
+        run: php tools/check-canonical.php
       - name: Восстановление демонстрационной базы
         run: |
           mysql -h127.0.0.1 -uroot gdeostatsya_demo < database/demo.sql

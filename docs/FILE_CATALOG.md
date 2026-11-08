@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **544**. Каталогов без корня: **25**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **545**. Каталогов без корня: **25**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -116,6 +116,7 @@
 <tr><td><a href="../tools/build-diagrams.py"><code>tools/build-diagrams.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/build-inventory.py"><code>tools/build-inventory.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/build-release.py"><code>tools/build-release.py</code></a></td><td>Инструмент сопровождения</td></tr>
+<tr><td><a href="../tools/check-canonical.php"><code>tools/check-canonical.php</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check-demo.php"><code>tools/check-demo.php</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check.py"><code>tools/check.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../web/.htaccess"><code>web/.htaccess</code></a></td><td>Веб-приложение</td></tr>

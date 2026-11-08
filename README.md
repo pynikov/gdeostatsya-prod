@@ -128,9 +128,9 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура ГдеОстаться: 544 файла, 25 каталогов без корня">
+<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура ГдеОстаться: 545 файлов, 25 каталогов без корня">
 
-**Состав выпуска:** 544 файла и 25 каталогов без корня. Корень показан отдельной строкой реестра.
+**Состав выпуска:** 545 файлов и 25 каталогов без корня. Корень показан отдельной строкой реестра.
 
 <details>
 <summary><strong>📂 Все каталоги · 25 каталогов и корень</strong></summary>
@@ -147,7 +147,7 @@
 <tr><td><code>docs/assets/technology-logos</code></td><td>11</td><td>0</td></tr>
 <tr><td><code>docs/licenses</code></td><td>4</td><td>0</td></tr>
 <tr><td><code>screenshots</code></td><td>48</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>5</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>6</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>13</td><td>10</td></tr>
 <tr><td><code>web/admin</code></td><td>2</td><td>0</td></tr>
 <tr><td><code>web/api</code></td><td>8</td><td>0</td></tr>
