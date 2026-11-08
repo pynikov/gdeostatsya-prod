@@ -1,0 +1,364 @@
+<p align="center"><img src="docs/assets/gdeostatsya-mark.svg" width="112" alt="ГдеОстаться — знак сервиса"></p>
+<h1 align="center">ГдеОстаться</h1>
+<p align="center"><strong>Жильё · Поездки · Объекты · Бронирования · Отзывы</strong></p>
+<p align="center"><strong>Версия 1.0.0</strong> · Веб-приложение для поиска размещения</p>
+<p align="center"><a href="https://gdeostatsya.wdsr.ru/">🚀 Открыть демонстрацию</a> · <a href="docs/INSTALL.md">🛠️ Установка</a> · <a href="docs/INDEX.md">📚 Документация</a></p>
+<a id="sections"></a>
+
+### Разделы
+
+<table width="100%">
+<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура комплекса</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты пользователей</strong></a></td><td align="center" width="250"><a href="#administration">🔐<br><strong>Административный раздел</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии разработки</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td><td align="center" width="250"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
+</table>
+
+---
+
+<a id="overview"></a>
+
+## 📌 Описание приложения
+
+**ГдеОстаться** — каталог гостиниц, квартир и загородных домов для поездок по России. Посетитель выбирает город и тип жилья, сравнивает объекты, изучает фотографии, удобства, условия проживания и отзывы.
+
+В демонстрации сохранение, загрузка, отправка сообщений и удаление данных закрыты сервером.
+
+**Рабочий путь:** поиск → каталог → карточка объекта → кабинет гостя или собственника.
+
+<table width="100%"><thead><tr><th align="left" width="330">Направление</th><th align="left" width="670">Содержание</th></tr></thead><tbody>
+<tr><td>Каталог</td><td>309 публичных объектов, в том числе 300 гостиниц; фильтры по городу, типу и категории.</td></tr>
+<tr><td>Поездки</td><td>История заявок, даты, стоимость, статусы и переписка.</td></tr>
+<tr><td>Объекты</td><td>Карточки собственника и десять разделов анкеты.</td></tr>
+<tr><td>Обзор сервиса</td><td>Объекты, участники, заявки, отзывы и настройки.</td></tr>
+</tbody></table>
+<details>
+<summary><strong>👥 Роли и доступ · 4 режима</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="330">Роль</th><th align="left" width="670">Доступ</th></tr></thead><tbody>
+<tr><td>Посетитель</td><td>Поиск, каталог, карточки и информационные страницы.</td></tr>
+<tr><td>Гость</td><td>Просмотр поездок, избранного, отзывов и сообщений.</td></tr>
+<tr><td>Собственник</td><td>Просмотр своих объектов, анкет, бронирований и показателей.</td></tr>
+<tr><td>Администратор</td><td>Просмотр общей статистики и настроек.</td></tr>
+</tbody></table>
+
+</details>
+
+[Вход и состав демонстрации](docs/DEMO.md) · [Развёртывание собственной копии](docs/INSTALL.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="screens"></a>
+
+## 💻 Основные экраны
+
+<details>
+<summary><strong>💻 Главная страница</strong></summary>
+
+<a href="screenshots/public-home-1440.jpg"><img src="screenshots/public-home-1440.jpg" width="900" alt="ГдеОстаться — Главная страница"></a>
+
+Главная страница. Демонстрационный набор от 8 ноября 2026 года.
+</details>
+
+<details>
+<summary><strong>💻 Каталог объектов</strong></summary>
+
+<a href="screenshots/public-catalog-1440.jpg"><img src="screenshots/public-catalog-1440.jpg" width="900" alt="ГдеОстаться — Каталог объектов"></a>
+
+Каталог объектов. Демонстрационный набор от 8 ноября 2026 года.
+</details>
+
+<details>
+<summary><strong>💻 Кабинет гостя</strong></summary>
+
+<a href="screenshots/guest-bookings-1440.jpg"><img src="screenshots/guest-bookings-1440.jpg" width="900" alt="ГдеОстаться — Кабинет гостя"></a>
+
+Кабинет гостя. Демонстрационный набор от 8 ноября 2026 года.
+</details>
+
+<details>
+<summary><strong>💻 Кабинет собственника</strong></summary>
+
+<a href="screenshots/owner-statistics-1440.jpg"><img src="screenshots/owner-statistics-1440.jpg" width="900" alt="ГдеОстаться — Кабинет собственника"></a>
+
+Кабинет собственника. Демонстрационный набор от 8 ноября 2026 года.
+</details>
+
+<details>
+<summary><strong>💻 Администратор</strong></summary>
+
+<a href="screenshots/admin-overview-1440.jpg"><img src="screenshots/admin-overview-1440.jpg" width="900" alt="ГдеОстаться — Администратор"></a>
+
+Администратор. Демонстрационный набор от 8 ноября 2026 года.
+</details>
+
+[Полный каталог и карта экранов](docs/SCREENSHOTS.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="architecture"></a>
+
+## 🧭 Архитектура комплекса
+
+<img src="docs/assets/readme-platform-architecture.svg" width="100%" alt="Роли и компоненты ГдеОстаться">
+
+<img src="docs/assets/readme-server-architecture.svg" width="100%" alt="Браузер, Nginx, PHP-FPM, MySQL и локальные ресурсы">
+
+<details>
+<summary><strong>🧭 Компоненты и потоки · 5 компонентов</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="330">Компонент</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
+<tr><td>Браузер</td><td>Формы, фильтры, вкладки и окна.</td></tr>
+<tr><td>Nginx</td><td>HTTPS, статические файлы, маршрутизация и ограничения доступа.</td></tr>
+<tr><td>PHP 8.3</td><td>Права, страницы, JSON API и расчёт показателей.</td></tr>
+<tr><td>MySQL 8.0</td><td>Данные объектов, поездок, отзывов и участников.</td></tr>
+<tr><td>Локальные ресурсы</td><td>Фотографии, шрифты, стили и сценарии интерфейса.</td></tr>
+</tbody></table>
+
+</details>
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="structure"></a>
+
+## 📂 Структура проекта
+
+<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура ГдеОстаться: 544 файла, 25 каталогов без корня">
+
+**Состав выпуска:** 544 файла и 25 каталогов без корня. Корень показан отдельной строкой реестра.
+
+<details>
+<summary><strong>📂 Все каталоги · 25 каталогов и корень</strong></summary>
+
+<table width="100%"><thead><tr><th width="650">Каталог</th><th width="175">Файлов напрямую</th><th width="175">Подкаталогов напрямую</th></tr></thead><tbody>
+<tr><td><code>.</code></td><td>9</td><td>7</td></tr>
+<tr><td><code>.github</code></td><td>0</td><td>1</td></tr>
+<tr><td><code>.github/workflows</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>database</code></td><td>3</td><td>0</td></tr>
+<tr><td><code>deploy</code></td><td>3</td><td>1</td></tr>
+<tr><td><code>deploy/errors</code></td><td>8</td><td>0</td></tr>
+<tr><td><code>docs</code></td><td>17</td><td>2</td></tr>
+<tr><td><code>docs/assets</code></td><td>6</td><td>1</td></tr>
+<tr><td><code>docs/assets/technology-logos</code></td><td>11</td><td>0</td></tr>
+<tr><td><code>docs/licenses</code></td><td>4</td><td>0</td></tr>
+<tr><td><code>screenshots</code></td><td>48</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>5</td><td>0</td></tr>
+<tr><td><code>web</code></td><td>13</td><td>10</td></tr>
+<tr><td><code>web/admin</code></td><td>2</td><td>0</td></tr>
+<tr><td><code>web/api</code></td><td>8</td><td>0</td></tr>
+<tr><td><code>web/css</code></td><td>11</td><td>1</td></tr>
+<tr><td><code>web/css/fonts</code></td><td>13</td><td>0</td></tr>
+<tr><td><code>web/guests</code></td><td>0</td><td>1</td></tr>
+<tr><td><code>web/guests/modules</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>web/icons</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>web/images</code></td><td>338</td><td>0</td></tr>
+<tr><td><code>web/includes</code></td><td>9</td><td>0</td></tr>
+<tr><td><code>web/js</code></td><td>10</td><td>0</td></tr>
+<tr><td><code>web/owners</code></td><td>0</td><td>1</td></tr>
+<tr><td><code>web/owners/modules</code></td><td>8</td><td>0</td></tr>
+<tr><td><code>web/pages</code></td><td>15</td><td>0</td></tr>
+</tbody></table>
+
+</details>
+
+[Все файлы](docs/FILE_CATALOG.md) · [Прямые и рекурсивные количества](docs/DIRECTORY_CATALOG.md) · [Машиночитаемый реестр](docs/REPOSITORY_INVENTORY.json).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="public"></a>
+
+## 🌐 Публичная часть
+
+<details>
+<summary><strong>🌐 Публичные страницы · 10 разделов</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="250">Страница</th><th align="left" width="450">Адрес</th><th align="left" width="300">Назначение</th></tr></thead><tbody>
+<tr><td>Главная</td><td><a href="https://gdeostatsya.wdsr.ru/">/</a></td><td>Поиск жилья, преимущества сервиса и переход к кабинетам</td></tr>
+<tr><td>О сервисе</td><td><a href="https://gdeostatsya.wdsr.ru/about">/about</a></td><td>Назначение каталога и источники сведений</td></tr>
+<tr><td>Каталог</td><td><a href="https://gdeostatsya.wdsr.ru/catalog">/catalog</a></td><td>Города, тип размещения, звёзды, стоимость и страницы выдачи</td></tr>
+<tr><td>Карточка объекта</td><td><a href="https://gdeostatsya.wdsr.ru/property?id=1">/property?id=1</a></td><td>Описание, фотографии, расположение, удобства, условия и отзывы</td></tr>
+<tr><td>Поиск</td><td><a href="https://gdeostatsya.wdsr.ru/search">/search</a></td><td>Переход к отфильтрованному каталогу</td></tr>
+<tr><td>Гостям</td><td><a href="https://gdeostatsya.wdsr.ru/guests">/guests</a></td><td>Подготовка поездки и работа с избранным</td></tr>
+<tr><td>Клиентам</td><td><a href="https://gdeostatsya.wdsr.ru/clients">/clients</a></td><td>Поиск размещения для поездок и помощь</td></tr>
+<tr><td>Агентам</td><td><a href="https://gdeostatsya.wdsr.ru/agents">/agents</a></td><td>Подбор объектов и сведения для партнёров</td></tr>
+<tr><td>Владельцам</td><td><a href="https://gdeostatsya.wdsr.ru/owners">/owners</a></td><td>Информация о размещении объекта и вход в кабинет</td></tr>
+<tr><td>Выбор кабинета</td><td><a href="https://gdeostatsya.wdsr.ru/login.php">/login.php</a></td><td>Вход гостя, собственника или администратора</td></tr>
+</tbody></table>
+
+</details>
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="workspaces"></a>
+
+## 👥 Кабинеты пользователей
+
+<details>
+<summary><strong>👤 Кабинет гостя · 6 вкладок</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="330">Вкладка</th><th align="left" width="670">Содержание</th></tr></thead><tbody>
+<tr><td>Профиль</td><td>Имя, контакты и сведения гостя</td></tr>
+<tr><td>Бронирования</td><td>Поездки, сроки, стоимость, статусы и сообщения</td></tr>
+<tr><td>Избранное</td><td>Сохранённые объекты размещения</td></tr>
+<tr><td>Отзывы</td><td>История оценок и впечатлений о поездках</td></tr>
+<tr><td>Переписка</td><td>Диалоги по объектам и заявкам</td></tr>
+<tr><td>Настройки</td><td>Параметры списка и уведомлений</td></tr>
+</tbody></table>
+
+</details>
+<details>
+<summary><strong>🏨 Кабинет собственника · 6 вкладок</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="330">Вкладка</th><th align="left" width="670">Содержание</th></tr></thead><tbody>
+<tr><td>Статистика</td><td>Объекты, заявки, суммы бронирований, оценки и показатели по месяцам</td></tr>
+<tr><td>Профиль объекта</td><td>Поиск по своим объектам, страницы списка и заполненность анкет</td></tr>
+<tr><td>Мой профиль</td><td>Контакты собственника и данные компании</td></tr>
+<tr><td>Бронирования</td><td>Фильтры заявок, статусы, гости и чат по заявке</td></tr>
+<tr><td>Отзывы</td><td>Оценки гостей по объектам владельца</td></tr>
+<tr><td>Настройки</td><td>Количество записей на странице и параметры кабинета</td></tr>
+</tbody></table>
+
+</details>
+<details>
+<summary><strong>📋 Анкета объекта · 10 разделов</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="330">Раздел</th><th align="left" width="670">Содержание</th></tr></thead><tbody>
+<tr><td>1</td><td>Идентификация и классификация</td></tr>
+<tr><td>2</td><td>Контакты и каналы связи</td></tr>
+<tr><td>3</td><td>Адрес, карта и окружение</td></tr>
+<tr><td>4</td><td>Парковка и транспорт</td></tr>
+<tr><td>5</td><td>Цены, наличие и оплата</td></tr>
+<tr><td>6</td><td>Номерной фонд</td></tr>
+<tr><td>7</td><td>Питание и точки F&amp;B</td></tr>
+<tr><td>8</td><td>Услуги и инфраструктура</td></tr>
+<tr><td>9</td><td>Описание и медиа</td></tr>
+<tr><td>10</td><td>Правила и политики</td></tr>
+</tbody></table>
+
+</details>
+
+[Полная карта страниц и форм](docs/ROUTES.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="administration"></a>
+
+## 🔐 Административный раздел
+
+<table width="100%"><thead><tr><th align="left" width="330">Раздел</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
+<tr><td>Обзор сервиса</td><td>Количество объектов, собственников, гостей, заявок, отзывов и диалогов.</td></tr>
+<tr><td>Настройки системы</td><td>Сроки заявок, параметры страниц и сводка по статусам.</td></tr>
+</tbody></table>
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="backend"></a>
+
+## 🔧 Серверная часть
+
+<details>
+<summary><strong>🔧 Компоненты серверной части · 6 групп</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="250">Группа</th><th align="left" width="450">Расположение</th><th align="left" width="300">Задача</th></tr></thead><tbody>
+<tr><td>Маршрутизация</td><td><code>web/router.php</code></td><td>Открытие страниц, объектов и служебных адресов.</td></tr>
+<tr><td>Доступ</td><td><code>web/includes/security.php</code></td><td>Сессии, роли, CSRF, параметры и режим просмотра.</td></tr>
+<tr><td>База</td><td><code>web/includes/config.php</code></td><td>PDO и отдельная конфигурация подключения.</td></tr>
+<tr><td>Данные интерфейса</td><td><code>web/api/</code></td><td>Подсказки, заявки, отзывы и сообщения.</td></tr>
+<tr><td>Показатели</td><td><code>web/owners/modules/</code></td><td>Статистика, поиск объектов и страницы списков.</td></tr>
+<tr><td>Рабочие данные</td><td><code>database/</code></td><td>Полный дамп и структура 16 таблиц и одного представления.</td></tr>
+</tbody></table>
+
+</details>
+
+[Все 8 обработчиков API](docs/API.md). Обработка выполняется при HTTP-запросах; отдельные задания cron и таймеры не требуются.
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="technologies"></a>
+
+## 🧰 Технологии разработки
+
+<img src="docs/assets/readme-technologies.svg" width="100%" alt="Логотипы PHP, MySQL, JavaScript, HTML5, CSS3, Nginx, Linux, Git и GitHub">
+
+<table width="100%"><thead><tr><th align="left" width="330">Технология</th><th align="left" width="670">Применение</th></tr></thead><tbody>
+<tr><td>PHP 8.3 / PDO MySQL</td><td>Страницы, доступ к данным, сессии и API.</td></tr>
+<tr><td>MySQL 8.0</td><td>Реляционное хранение данных, индексы и связи.</td></tr>
+<tr><td>JavaScript / HTML5 / CSS3</td><td>Вкладки, поиск, модальные окна и адаптивная вёрстка.</td></tr>
+<tr><td>Nginx / PHP-FPM</td><td>Веб-сервер и выполнение приложения.</td></tr>
+<tr><td>Manrope / Inter / Rubik</td><td>Локальные шрифты интерфейса.</td></tr>
+<tr><td>Git / GitHub / Python 3</td><td>Хранение исходников и формирование каталогов документации.</td></tr>
+</tbody></table>
+
+[Источники логотипов, фотографий и лицензии](docs/THIRD_PARTY.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="database"></a>
+
+## 💾 База данных
+
+<img src="docs/assets/readme-er.svg" width="100%" alt="Основные связи объектов, пользователей, заявок и сообщений">
+
+<details>
+<summary><strong>💾 Таблицы и представление · 17 объектов</strong></summary>
+
+<table width="100%"><thead><tr><th align="left" width="650">Таблица или представление</th><th align="left" width="175">Столбцов</th><th align="left" width="175">Записей</th></tr></thead><tbody>
+<tr><td><a href="docs/DATABASE.md#admins"><code>admins</code></a></td><td>4</td><td>1</td></tr>
+<tr><td><a href="docs/DATABASE.md#booking_messages"><code>booking_messages</code></a></td><td>10</td><td>898</td></tr>
+<tr><td><a href="docs/DATABASE.md#booking_requests"><code>booking_requests</code></a></td><td>18</td><td>300</td></tr>
+<tr><td><a href="docs/DATABASE.md#booking_requests_extended"><code>booking_requests_extended</code></a></td><td>35</td><td>300</td></tr>
+<tr><td><a href="docs/DATABASE.md#bookings"><code>bookings</code></a></td><td>13</td><td>300</td></tr>
+<tr><td><a href="docs/DATABASE.md#chat_conversations"><code>chat_conversations</code></a></td><td>8</td><td>300</td></tr>
+<tr><td><a href="docs/DATABASE.md#chat_messages"><code>chat_messages</code></a></td><td>7</td><td>898</td></tr>
+<tr><td><a href="docs/DATABASE.md#favorites"><code>favorites</code></a></td><td>4</td><td>195</td></tr>
+<tr><td><a href="docs/DATABASE.md#guest_reviews"><code>guest_reviews</code></a></td><td>7</td><td>52</td></tr>
+<tr><td><a href="docs/DATABASE.md#guests"><code>guests</code></a></td><td>14</td><td>39</td></tr>
+<tr><td><a href="docs/DATABASE.md#owners"><code>owners</code></a></td><td>12</td><td>4</td></tr>
+<tr><td><a href="docs/DATABASE.md#properties"><code>properties</code></a></td><td>66</td><td>313</td></tr>
+<tr><td><a href="docs/DATABASE.md#property_blocks"><code>property_blocks</code></a></td><td>7</td><td>3130</td></tr>
+<tr><td><a href="docs/DATABASE.md#property_images"><code>property_images</code></a></td><td>12</td><td>345</td></tr>
+<tr><td><a href="docs/DATABASE.md#reviews"><code>reviews</code></a></td><td>8</td><td>52</td></tr>
+<tr><td><a href="docs/DATABASE.md#system_settings"><code>system_settings</code></a></td><td>6</td><td>4</td></tr>
+<tr><td><a href="docs/DATABASE.md#user_settings"><code>user_settings</code></a></td><td>7</td><td>39</td></tr>
+</tbody></table>
+
+</details>
+
+[Полный каталог столбцов](docs/DATABASE.md) · [Структура SQL](database/schema.sql) · [Полный дамп](database/demo.sql).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="history"></a>
+
+## 🕘 История изменений
+
+<table width="100%"><thead><tr><th align="left" width="250">Дата</th><th align="left" width="450">Версия</th><th align="left" width="300">Выпуск</th></tr></thead><tbody>
+<tr><td>8 ноября 2026</td><td>1.0.0</td><td>Первое издание исходников: каталог, три кабинета, анкеты объектов, демонстрационные поездки и сообщения, локальные ресурсы и полный дамп.</td></tr>
+</tbody></table>
+
+[Полная история изменений](CHANGELOG.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+[Все подразделы и поля анкеты](docs/OBJECT_FIELDS.md).

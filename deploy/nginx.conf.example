@@ -1,0 +1,20 @@
+server {
+    listen 443 ssl;
+    server_name stay.example.org;
+    root /srv/gdeostatsya/web;
+    index index.php;
+    include /srv/gdeostatsya/deploy/nginx-errors.conf;
+    # Configure the certificate and key for this domain.
+    location ~ /\. { return 404; }
+    location ~ ^/(?:includes|private|tools|tests|logs|backups)(?:/|$) { return 404; }
+    location ~* \.(?:sql|log|bak|ini|env|md|sh|py|tar|gz|zip|json|ya?ml)$ { return 404; }
+    location ~ ^/(?:css|js|images|icons|vendor)/[A-Za-z0-9_./-]+\.(?:css|js|png|jpg|jpeg|webp|svg|woff2?)$ { try_files $uri =404; }
+    location / {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root/router.php;
+        fastcgi_param SCRIPT_NAME /router.php;
+        fastcgi_param GDE_DATABASE_CONFIG /srv/gdeostatsya/private/database.php;
+        fastcgi_param GDE_BASE_URL https://stay.example.org;
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    }
+}

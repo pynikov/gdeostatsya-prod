@@ -1,0 +1,4 @@
+<?php
+declare(strict_types=1);
+function gde_status_label(string $status):string{return ['new'=>'Новая','in_discussion'=>'Обсуждается','confirmed'=>'Подтверждена','completed'=>'Завершена','cancelled'=>'Отменена','pending'=>'На рассмотрении','active'=>'Активен','draft'=>'Черновик','blocked'=>'Заблокирован','expired'=>'Срок истёк','payment_overdue'=>'Оплата просрочена'][$status]??'Статус не указан';}
+function gde_property_type_label(string $type):string{return ['hotel'=>'Гостиница','business-hotel'=>'Бизнес-отель','resort'=>'Курортный отель','boutique-hotel'=>'Бутик-отель','apartment'=>'Апартаменты','apart-hotel'=>'Апарт-отель','guesthouse'=>'Гостевой дом','hostel'=>'Хостел','villa'=>'Вилла','cottage'=>'Коттедж','camping'=>'Кемпинг','sanatorium'=>'Санаторий','pension'=>'Пансионат','bed-and-breakfast'=>'Ночлег и завтрак'][$type]??'Объект размещения';}

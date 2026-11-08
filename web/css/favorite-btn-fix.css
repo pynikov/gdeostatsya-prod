@@ -1,0 +1,97 @@
+/* Полное переопределение стилей кнопки избранного */
+
+/* Убираем все псевдоэлементы ТОЛЬКО на странице свойства */
+.property-price-display .favorite-btn::before,
+.property-price-display .favorite-btn::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Полностью переопределяем стили кнопки ТОЛЬКО на странице свойства */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn {
+    /* Убираем все наследуемые стили */
+    all: unset !important;
+    
+    /* Применяем стили как у кнопки "Забронировать" */
+    display: inline-block !important;
+    padding: 1rem 2rem !important;
+    border: 1px solid rgba(0,0,0,0.05) !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    background-color: white !important;
+    color: #2c3e50 !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1) !important;
+    font-size: 1.1rem !important;
+    width: 100% !important;
+    margin-top: 0.5rem !important;
+    font-family: inherit !important;
+    line-height: normal !important;
+    box-sizing: border-box !important;
+}
+
+/* Hover эффект */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
+}
+
+/* Состояние "в избранном" */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn.is-favorite {
+    background-color: #e8f5e8 !important;
+    color: #27ae60 !important;
+    border-color: #27ae60 !important;
+}
+
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn.is-favorite:hover {
+    background-color: #27ae60 !important;
+    color: white !important;
+    box-shadow: 0 8px 25px rgba(39, 174, 96, 0.3) !important;
+}
+
+/* Убираем все псевдоэлементы для всех возможных селекторов ТОЛЬКО на странице свойства */
+.property-price-display button.property-btn.favorite-btn::before,
+.property-price-display button.property-btn.favorite-btn::after,
+.property-price-display .property-btn.favorite-btn::before,
+.property-price-display .property-btn.favorite-btn::after,
+.property-price-display .favorite-btn::before,
+.property-price-display .favorite-btn::after {
+    display: none !important;
+    content: none !important;
+    visibility: hidden !important;
+}
+
+/* Принудительно показываем весь текст внутри кнопки */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn {
+    text-indent: 0 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+/* Принудительно показываем все дочерние элементы */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn * {
+    display: inline !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Дополнительная защита от скрытия текста ТОЛЬКО на странице свойства */
+.property-price-display .favorite-btn {
+    font-size: 1.1rem !important;
+    line-height: 1.4 !important;
+}
+
+/* Убираем возможные transform или clip-path */
+.property-price-display button.property-btn.property-btn-light.property-btn-lg.property-w-100.property-mt-2.favorite-btn {
+    transform: none !important;
+    clip-path: none !important;
+    mask: none !important;
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "font": "manrope",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "font": "inter",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+    "license": "SIL Open Font License 1.1"
+  },
+  {
+    "font": "rubik",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/OFL.txt",
+    "license": "SIL Open Font License 1.1"
+  }
+]

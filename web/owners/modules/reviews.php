@@ -1,0 +1,5 @@
+<?php
+require_once __DIR__.'/../../includes/config.php';
+if(empty($_SESSION['owner_logged_in']))gde_deny('Доступ запрещён.',403);
+$pdo=getDBConnection();$stmt=$pdo->prepare('SELECT r.rating,r.review_text,r.created_at,p.name AS property_name,g.first_name,g.last_name FROM guest_reviews r JOIN properties p ON p.id=r.property_id JOIN guests g ON g.id=r.guest_id WHERE p.owner_id=? ORDER BY r.created_at DESC');$stmt->execute([$_SESSION['owner_id']]);$reviews=$stmt->fetchAll();
+?><section class="portfolio-section"><h2>Отзывы о демонстрационных объектах</h2><p>Все отзывы вымышлены. Ответы и изменение оценок отключены.</p><?php if(!$reviews):?><p>Отзывов пока нет.</p><?php endif;?><div class="portfolio-grid"><?php foreach($reviews as $review):?><article><h3><?=gde_e($review['property_name'])?></h3><p><?=str_repeat('★',(int)$review['rating'])?></p><p><?=gde_e($review['review_text'])?></p><small><?=gde_e($review['first_name'].' '.$review['last_name'])?></small></article><?php endforeach;?></div></section>

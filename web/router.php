@@ -1,0 +1,13 @@
+<?php
+require_once __DIR__.'/includes/security.php';
+$publicBase=rtrim(getenv('GDE_BASE_URL')?:'https://gdeostatsya.wdsr.ru','/');
+$uri=parse_url($_SERVER['REQUEST_URI']??'/',PHP_URL_PATH)?:'/';$uri=rawurldecode($uri);
+if(preg_match('#^/(?:css|js|images|icons|vendor)/[A-Za-z0-9_./-]+\.(?:css|js|png|jpg|jpeg|webp|svg|woff2?)$#D',$uri)&&is_file(__DIR__.$uri)){return false;}
+if($uri==='/robots.txt'){header('Content-Type: text/plain;charset=utf-8');echo "User-agent: *\nAllow: /$\nDisallow: /api/\nDisallow: /admin/\nDisallow: /owners\nDisallow: /guest-dashboard\nDisallow: /chat\nDisallow: /pages/\nSitemap: {$publicBase}/sitemap.xml\n";return;}
+if($uri==='/sitemap.xml'){header('Content-Type: application/xml;charset=utf-8');echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'.htmlspecialchars($publicBase,ENT_XML1|ENT_QUOTES,'UTF-8').'/</loc></url></urlset>';return;}
+$routes=['/'=>'index.php','/index.php'=>'index.php','/about'=>'pages/about.php','/about.php'=>'pages/about.php','/demo'=>'index.php','/login'=>'login.php','/login.php'=>'login.php','/admin-login'=>'admin-login.php','/admin-login.php'=>'admin-login.php','/demo-login.php'=>'demo-login.php','/logout'=>'pages/logout.php','/logout.php'=>'pages/logout.php','/owners'=>'pages/owners.php','/owners.php'=>'pages/owners.php','/guest-dashboard'=>'pages/guest-dashboard.php','/guest-dashboard.php'=>'pages/guest-dashboard.php','/catalog'=>'pages/catalog.php','/catalog.php'=>'pages/catalog.php','/search'=>'pages/search.php','/search.php'=>'pages/search.php','/property'=>'pages/property.php','/property.php'=>'pages/property.php','/property-edit.php'=>'pages/property-edit.php','/property-edit'=>'pages/property-edit.php','/guests'=>'pages/guests.php','/clients'=>'pages/clients.php','/agents'=>'pages/agents.php','/admin/'=>'admin/index.php','/admin'=>'admin/index.php','/chat.php'=>'chat.php','/get-image.php'=>'get-image.php','/get-gallery.php'=>'get-gallery.php'];
+if(preg_match('#^/pages/(catalog|property|property-edit|owners|guest-dashboard|search|about)\.php$#D',$uri,$m)){$routes[$uri]='pages/'.$m[1].'.php';}
+if(isset($routes[$uri])){chdir(dirname(__DIR__.'/'.$routes[$uri]));require __DIR__.'/'.$routes[$uri];return;}
+if(preg_match('#^/(api/(?:autocomplete|favorites|reviews|settings|booking-requests|booking-messages|chat)|owners/modules/(?:statistics|profile|my-profile|reviews|requisites|settings|bookings)|guests/modules/settings|admin/settings)\.php$#D',$uri,$m)){chdir(dirname(__DIR__.$uri));require __DIR__.$uri;return;}
+if(preg_match('#^/([a-z0-9-]+(?:/[a-z0-9-]+)?)/?$#D',$uri,$m)){$_GET['slug']=$m[1];require __DIR__.'/pages/property.php';return;}
+gde_deny('Страница не найдена.',404);

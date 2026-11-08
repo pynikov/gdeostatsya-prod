@@ -1,0 +1,37 @@
+/* Loaded after property-edit.css; only editor status and completion dialogs. */
+.gde-app .completion-percentage.property-block-status-icon {
+    display:inline-flex!important;
+    align-items:center;
+    justify-content:center;
+    width:auto!important;
+    min-width:48px;
+    height:auto!important;
+    min-height:30px;
+    line-height:1.3!important;
+    padding:4px 8px!important;
+    font-family:inherit!important;
+    font-size:13px!important;
+    font-weight:600!important;
+    border-radius:8px!important;
+    background:#edf2f8!important;
+    white-space:nowrap;
+    flex-shrink:0;
+}
+.gde-app .completion-percentage:focus-visible,
+.gde-app .block-details-modal button:focus-visible {
+    outline:3px solid #2563eb;
+    outline-offset:3px;
+}
+.gde-app .block-details-modal .completion-circle {
+    flex:0 0 60px;
+    min-width:60px;
+    min-height:60px;
+    white-space:nowrap;
+}
+.gde-app .block-details-modal .completion-info { min-width:0; }
+.gde-app .block-details-modal .modal-header { gap:16px; }
+.gde-app .block-details-modal .modal-close { flex:0 0 40px;min-width:40px;min-height:40px; }
+@media(max-width:480px) {
+    .gde-app .block-details-modal .completion-summary { gap:12px;padding:12px; }
+    .gde-app .block-details-modal .modal-body { padding:20px; }
+}

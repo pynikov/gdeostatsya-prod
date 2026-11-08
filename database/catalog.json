@@ -1,0 +1,2170 @@
+{
+  "tables": {
+    "admins": 1,
+    "booking_messages": 898,
+    "booking_requests": 300,
+    "booking_requests_extended": 300,
+    "bookings": 300,
+    "chat_conversations": 300,
+    "chat_messages": 898,
+    "favorites": 195,
+    "guest_reviews": 52,
+    "guests": 39,
+    "owners": 4,
+    "properties": 313,
+    "property_blocks": 3130,
+    "property_images": 345,
+    "reviews": 52,
+    "system_settings": 4,
+    "user_settings": 39
+  },
+  "columns": [
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "admins",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(50)",
+      "extra": "",
+      "table": "admins",
+      "column": "username",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "admins",
+      "column": "password",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "admins",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "booking_messages",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "booking_request_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "enum('guest','owner')",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "sender_type",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "sender_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "message",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "attachment_path",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "attachment_name",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "is_read",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "",
+      "table": "booking_messages",
+      "column": "read_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "booking_messages",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "booking_requests",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "guest_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "check_in_desired",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "check_out_desired",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "guests_count",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "initial_message",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "type": "enum('new','in_discussion','confirmed','cancelled','completed')",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "status",
+      "default": "new",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "unread_by_guest",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "unread_by_owner",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "booking_requests",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "booking_requests",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "last_message_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "adults_count",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "children_count",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "expires_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "confirmed_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests",
+      "column": "payment_deadline",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "id",
+      "default": "0",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "guest_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "check_in_desired",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "check_out_desired",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "guests_count",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "initial_message",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "enum('new','in_discussion','confirmed','cancelled','completed')",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "status",
+      "default": "new",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "unread_by_guest",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "unread_by_owner",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "booking_requests_extended",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "booking_requests_extended",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "last_message_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "adults_count",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "children_count",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "expires_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "confirmed_at",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "datetime",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "payment_deadline",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "property_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "city",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "first_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "last_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "guest_email",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "guest_phone",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "owner_first_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "owner_last_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "owner_email",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "check_in_formatted",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "check_out_formatted",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(21)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "created_formatted",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(21)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "expires_formatted",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(21)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "payment_deadline_formatted",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "nights_count",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "bigint",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "total_guests",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(15)",
+      "extra": "",
+      "table": "booking_requests_extended",
+      "column": "effective_status",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "bookings",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "bookings",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "bookings",
+      "column": "guest_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "bookings",
+      "column": "guest_email",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "bookings",
+      "column": "guest_phone",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "bookings",
+      "column": "check_in",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "bookings",
+      "column": "check_out",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "bookings",
+      "column": "guests_count",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(10,2)",
+      "extra": "",
+      "table": "bookings",
+      "column": "total_price",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "enum('pending','confirmed','cancelled','completed')",
+      "extra": "",
+      "table": "bookings",
+      "column": "status",
+      "default": "pending",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "bookings",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "bookings",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "bookings",
+      "column": "booking_request_id",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "chat_conversations",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "chat_conversations",
+      "column": "guest_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "chat_conversations",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "chat_conversations",
+      "column": "owner_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "enum('active','closed')",
+      "extra": "",
+      "table": "chat_conversations",
+      "column": "status",
+      "default": "active",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "chat_conversations",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "chat_conversations",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "chat_conversations",
+      "column": "booking_request_id",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "chat_messages",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "chat_messages",
+      "column": "conversation_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "enum('guest','owner')",
+      "extra": "",
+      "table": "chat_messages",
+      "column": "sender_type",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "chat_messages",
+      "column": "sender_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "chat_messages",
+      "column": "message",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "chat_messages",
+      "column": "is_read",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "chat_messages",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "favorites",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "favorites",
+      "column": "guest_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "favorites",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "favorites",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "guest_reviews",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "guest_reviews",
+      "column": "guest_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "guest_reviews",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "guest_reviews",
+      "column": "rating",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "guest_reviews",
+      "column": "review_text",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "guest_reviews",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "guest_reviews",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "guests",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "guests",
+      "column": "first_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "guests",
+      "column": "last_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "guests",
+      "column": "middle_name",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "guests",
+      "column": "email",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "guests",
+      "column": "phone",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "guests",
+      "column": "citizenship",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "guests",
+      "column": "passport_series",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "guests",
+      "column": "passport_number",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "date",
+      "extra": "",
+      "table": "guests",
+      "column": "birth_date",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "guests",
+      "column": "password_hash",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "guests",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "guests",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "guests",
+      "column": "is_active",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "owners",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "owners",
+      "column": "email",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "owners",
+      "column": "password",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "owners",
+      "column": "first_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "owners",
+      "column": "last_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "owners",
+      "column": "phone",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "owners",
+      "column": "company_name",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(12)",
+      "extra": "",
+      "table": "owners",
+      "column": "inn",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "owners",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "owners",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "owners",
+      "column": "is_verified",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "enum('active','pending','blocked')",
+      "extra": "",
+      "table": "owners",
+      "column": "status",
+      "default": "pending",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "properties",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "owner_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "properties",
+      "column": "name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "properties",
+      "column": "slug",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "properties",
+      "column": "name_en",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "description",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "enum('hotel','apartment','apart-hotel','guesthouse','hostel','villa','cottage','camping','sanatorium','pension')",
+      "extra": "",
+      "table": "properties",
+      "column": "type",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "official_stars",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "properties",
+      "column": "registry_number",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "opening_year",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "floors_count",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "rooms_total",
+      "default": "1",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "staff_languages",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "properties",
+      "column": "has_reception",
+      "default": "1",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(50)",
+      "extra": "",
+      "table": "properties",
+      "column": "reception_hours",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "properties",
+      "column": "self_checkin_enabled",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "self_checkin_instructions",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "address",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "properties",
+      "column": "city",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "properties",
+      "column": "region",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(10,8)",
+      "extra": "",
+      "table": "properties",
+      "column": "latitude",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(11,8)",
+      "extra": "",
+      "table": "properties",
+      "column": "longitude",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "rooms_count",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(10,2)",
+      "extra": "",
+      "table": "properties",
+      "column": "price_per_night",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "amenities",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "images",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "enum('draft','pending','active','blocked')",
+      "extra": "",
+      "table": "properties",
+      "column": "status",
+      "default": "draft",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "properties",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "properties",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "phones",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "emails",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "properties",
+      "column": "website",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "messengers",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "socials",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_country",
+      "default": "Россия",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(200)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_region",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(200)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_city",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(300)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_street",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(50)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_house",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "properties",
+      "column": "address_postal_code",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(5,2)",
+      "extra": "",
+      "table": "properties",
+      "column": "distance_to_center",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "poi_list",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "nearby_list",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "parking_data",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "decimal(10,2)",
+      "extra": "",
+      "table": "properties",
+      "column": "price_from_rub",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "tourist_tax",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "payment_conditions",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "payment_methods",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "room_categories",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "properties",
+      "column": "outlets_count",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "outlets",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "breakfast",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "room_service",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "banquet_catering",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "services_infrastructure",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "short_description",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "full_description",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "gallery",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "checkin_checkout",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "early_late_policy",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "children_extra_beds",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "pets_policy",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "guest_documents",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "properties",
+      "column": "cancellation_prepayment",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "properties",
+      "column": "deposits_fees",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "json",
+      "extra": "",
+      "table": "properties",
+      "column": "source_notes",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "property_blocks",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "property_blocks",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "property_blocks",
+      "column": "block_number",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "longtext",
+      "extra": "",
+      "table": "property_blocks",
+      "column": "block_data",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "property_blocks",
+      "column": "is_completed",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "property_blocks",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "property_blocks",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "property_images",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "property_images",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "property_images",
+      "column": "filename",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "property_images",
+      "column": "original_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "property_images",
+      "column": "file_path",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "property_images",
+      "column": "file_size",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "property_images",
+      "column": "mime_type",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "property_images",
+      "column": "sort_order",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "property_images",
+      "column": "caption",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "property_images",
+      "column": "is_cover",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "property_images",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "property_images",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "reviews",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "column": "property_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "column": "booking_id",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "reviews",
+      "column": "guest_name",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "column": "rating",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "reviews",
+      "column": "comment",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "reviews",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "reviews",
+      "column": "is_approved",
+      "default": "0",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "system_settings",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "system_settings",
+      "column": "setting_key",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "system_settings",
+      "column": "setting_value",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "system_settings",
+      "column": "description",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "system_settings",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "system_settings",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "type": "int",
+      "extra": "auto_increment",
+      "table": "user_settings",
+      "column": "id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "type": "enum('guest','owner')",
+      "extra": "",
+      "table": "user_settings",
+      "column": "user_type",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "int",
+      "extra": "",
+      "table": "user_settings",
+      "column": "user_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "user_settings",
+      "column": "setting_key",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "text",
+      "extra": "",
+      "table": "user_settings",
+      "column": "setting_value",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "user_settings",
+      "column": "created_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+      "table": "user_settings",
+      "column": "updated_at",
+      "default": "CURRENT_TIMESTAMP",
+      "nullable": "YES"
+    }
+  ],
+  "views": [
+    "booking_requests_extended"
+  ],
+  "base_table_count": 16,
+  "stored_records": 6870
+}

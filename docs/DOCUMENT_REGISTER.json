@@ -1,0 +1,113 @@
+{
+  "version": "1.0.0",
+  "documents": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "51a60a80944dda946f8f5afe2b94cf0d7eaf1239ef7a62651ea91a3ab0fefed9"
+    },
+    {
+      "path": "database/catalog.json",
+      "sha256": "2ad8e91e6f53b78bb316b024a4234e6426b96dd79359eca5e0c2025fe2a3cf10"
+    },
+    {
+      "path": "database/demo.sql",
+      "sha256": "70dffa2722d5c4d5bc86c6799557091a781db4041000dfaa6f504cc1b98d852a"
+    },
+    {
+      "path": "database/schema.sql",
+      "sha256": "3d6c386207ac118c8cc335f1ab2f47e29c36cae35c669ec511d62b248a51d6b5"
+    },
+    {
+      "path": "docs/API.md",
+      "sha256": "70db2cf6a42f14de94e291d7495b2cb065cff710fc4f0283d0db516a4a105aed"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "97e76ffb8016dc6c7abca007ed088e370f3c8b6553c7f56c75e12c7ceee2eb53"
+    },
+    {
+      "path": "docs/assets/gdeostatsya-mark.svg",
+      "sha256": "5e9f6232215e826452bad71f0d85e040d6ebfeda9721192b0283281b564562d5"
+    },
+    {
+      "path": "docs/assets/readme-er.svg",
+      "sha256": "892dd8b6ccac1e82049e8facf5de059a0cdc90babd97f2a3d0a23ea82ab28b9a"
+    },
+    {
+      "path": "docs/assets/readme-platform-architecture.svg",
+      "sha256": "b8f47ac1a7a149300808bbea6fca5e498574f8f4bcb0b79b537b0648446ad3a4"
+    },
+    {
+      "path": "docs/assets/readme-server-architecture.svg",
+      "sha256": "d04d089cd3517b64fca4f6b5d84787b3d081338f102bd14b24341dbc21a61eb2"
+    },
+    {
+      "path": "docs/assets/readme-structure.svg",
+      "sha256": "4d2a63f7a2da59768ec7b5adcd513e910297a1c02df8efeeaf0cafbd65f4bbc1"
+    },
+    {
+      "path": "docs/assets/readme-technologies.svg",
+      "sha256": "741b72abd3dcba1aab8e832302d9e6b2691886c2b69e120d7f29107160634804"
+    },
+    {
+      "path": "docs/DATABASE.md",
+      "sha256": "1b12b79035aa040cd71ab366caf25cbde602d04aa251dde6d0221f8f693cb64f"
+    },
+    {
+      "path": "docs/DEMO.md",
+      "sha256": "cd77872671a4bff354c1187fab359fdc96b152dd521e528afd0719c9effd88a6"
+    },
+    {
+      "path": "docs/DIRECTORY_CATALOG.md",
+      "sha256": "957cb022661a84a948a976b36f3ee404d7cb2cff8a24f15fefa3d6a534382ca2"
+    },
+    {
+      "path": "docs/FILE_CATALOG.md",
+      "sha256": "0ca60054b5ad9e51b399612046a2520ee1aadf2b29505b8215ad57cf6a23dc60"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "sha256": "0d9173699ea335a39a73d79aad1bceca09b4ef4bf4e914a29ebfdd8985062964"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "sha256": "768b5edd5d7add2aafce458af803e03c9537d982e74989399cbb7e97b52e531d"
+    },
+    {
+      "path": "docs/OBJECT_FIELDS.md",
+      "sha256": "4c81fc4d65e271868ce24acec4201c34ba492e7cb9ea2a88665a9377bb3dbfc9"
+    },
+    {
+      "path": "docs/ROUTES.md",
+      "sha256": "fe76f5bf51c1ecdfb1f5cc810cf751f156dc15b4178cea5846816becc07cdbdf"
+    },
+    {
+      "path": "docs/SCREENSHOTS.md",
+      "sha256": "609093505b24b4008f5252f4eb58c400b5c3bea3c8f6c585061ff1f272351891"
+    },
+    {
+      "path": "docs/SOURCE_COMPONENTS.md",
+      "sha256": "fb1f3bb564d12471cfbeb26318ad7a92bf4635b05897b41b12edf6e91fd41314"
+    },
+    {
+      "path": "docs/THIRD_PARTY.md",
+      "sha256": "6752eb55c522a5269530c7b248bbbb2f449ef5948a7ad943bb17ced4ca7936d5"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "85eab917b82cc13ed7ce5f91052d71af89a01521ca9d4dd80c0e88e6ecdc9750"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "a6112238a2d69921256942ab6f8eefe937f72b4adcb1b6ebd4e1b3070c20218e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "cc95092fc3d697a435ff08f8a45977328212952a5039f0cabe97212ac0eb385c"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    }
+  ]
+}

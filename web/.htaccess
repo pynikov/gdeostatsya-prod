@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(?:includes|logs|\.git)(?:/|$) - [R=404,L]
+RewriteRule (?:backup|refactor|-old|\.bak) - [R=404,L,NC]
+RewriteRule ^(?:css|js|images|icons|vendor)/[A-Za-z0-9_./-]+\.(?:css|js|png|jpg|jpeg|webp|svg|woff2?)$ - [L]
+RewriteRule ^router\.php$ - [L]
+RewriteRule ^ router.php [L,QSA]
+<FilesMatch "(^\.|\.(?:log|ini|sql|env|json|bak|zip|gz)$)">
+Require all denied
+</FilesMatch>
