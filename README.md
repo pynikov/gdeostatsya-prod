@@ -8,9 +8,9 @@
 ### Разделы
 
 <table width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты</strong></a></td><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#overview"><img src="docs/assets/menu/01.svg" width="160" height="64" alt="📌 О б з о р"></a></td><td align="center" width="250"><a href="#screens"><img src="docs/assets/menu/02.svg" width="160" height="64" alt="💻 О с н о в н ы е э к р а н ы"></a></td><td align="center" width="250"><a href="#architecture"><img src="docs/assets/menu/03.svg" width="160" height="64" alt="🧭 А р х и т е к т у р а"></a></td><td align="center" width="250"><a href="#structure"><img src="docs/assets/menu/04.svg" width="160" height="64" alt="📂 С т р у к т у р а"></a></td></tr>
+<tr><td align="center" width="250"><a href="#public"><img src="docs/assets/menu/05.svg" width="160" height="64" alt="🌐 П у б л и ч н а я ч а с т ь"></a></td><td align="center" width="250"><a href="#workspaces"><img src="docs/assets/menu/06.svg" width="160" height="64" alt="👥 К а б и н е т ы"></a></td><td align="center" width="250"><a href="#administration"><img src="docs/assets/menu/07.svg" width="160" height="64" alt="🔐 А д м и н и с т р и р о в а н и е"></a></td><td align="center" width="250"><a href="#backend"><img src="docs/assets/menu/08.svg" width="160" height="64" alt="🔧 С е р в е р н а я ч а с т ь"></a></td></tr>
+<tr><td align="center" width="250"><a href="#technologies"><img src="docs/assets/menu/09.svg" width="160" height="64" alt="🧰 Т е х н о л о г и и"></a></td><td align="center" width="250"><a href="#database"><img src="docs/assets/menu/10.svg" width="160" height="64" alt="💾 Б а з а д а н н ы х"></a></td><td align="center" width="250"><a href="#history"><img src="docs/assets/menu/11.svg" width="160" height="64" alt="🕘 И с т о р и я"></a></td><td align="center" width="250"><a href="docs/INDEX.md"><img src="docs/assets/menu/12.svg" width="160" height="64" alt="📚 Д о к у м е н т а ц и я"></a></td></tr>
 </table>
 
 ---
@@ -128,12 +128,12 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура проекта: 567 файлов, 26 каталогов">
+<img src="docs/assets/readme-structure.svg" width="100%" alt="Структура проекта: 579 файлов, 27 каталогов">
 
-**567 файлов · 26 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**579 файлов · 27 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
-<summary><strong>📂 Все каталоги и корень · строк: 27</strong></summary>
+<summary><strong>📂 Все каталоги и корень · строк: 28</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
 <tr><td><a href="."><code>.</code></a></td><td>11</td><td>7</td></tr>
@@ -143,7 +143,8 @@
 <tr><td><a href="deploy"><code>deploy</code></a></td><td>3</td><td>1</td></tr>
 <tr><td><a href="deploy/errors"><code>deploy/errors</code></a></td><td>8</td><td>0</td></tr>
 <tr><td><a href="docs"><code>docs</code></a></td><td>20</td><td>2</td></tr>
-<tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>2</td></tr>
+<tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
+<tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>12</td><td>0</td></tr>
 <tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="docs/licenses"><code>docs/licenses</code></a></td><td>4</td><td>0</td></tr>
