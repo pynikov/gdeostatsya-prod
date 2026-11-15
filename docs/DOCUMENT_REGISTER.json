@@ -43,7 +43,7 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "8e4f3b3a16b4e3a64855393446c1d3022b693f9db253f3d27425c57d15847edc"
+      "sha256": "83502da690c18e70c447b856c80597ff1a315ccd7f5a6c329bbec04ff3dee1a6"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -95,15 +95,15 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "f2778da158cd2865ca44652f1834db1b7a6ccae51d123dfe6b46287c2d609ac5"
+      "sha256": "29ffab3e48a8ab15363e93a02085812e8ed1cb313e9b232b8af9be8acd0685bb"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "9799674ebddd8bae74d7786d7a6a8addf7fc4e269a76b8cffd2e0928e1cb16d3"
+      "sha256": "1a04912695faa2534763c5f7d23951a181a308522ae295906a92ad5bd1a15d24"
     },
     {
       "path": "docs/INDEX.md",
-      "sha256": "0d9173699ea335a39a73d79aad1bceca09b4ef4bf4e914a29ebfdd8985062964"
+      "sha256": "eaf4213b247526dcd7c3dfa0732af4404e4dc46f41dc17658916ae2c062a81de"
     },
     {
       "path": "docs/INSTALL.md",
@@ -139,7 +139,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8d8ebd8e253389b0962a6f6a9ad7f825b7b4f48521dafc28e859d3d693872dc7"
+      "sha256": "94ff69eaaf072e0e4351eec8e21829c2218094d202debaaac442bca1492d707d"
     },
     {
       "path": "VERSION",

@@ -1,11 +1,15 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **556**. Каталогов без корня: **26**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **567**. Каталогов без корня: **26**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
+<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Описание и условия выпуска</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
 <tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Описание и условия выпуска</td></tr>
+<tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Описание и условия выпуска</td></tr>
+
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Описание и условия выпуска</td></tr>
+
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Описание и условия выпуска</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Описание и условия выпуска</td></tr>
 <tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -34,6 +38,9 @@
 <tr><td><a href="../docs/DIRECTORY_CATALOG.md"><code>docs/DIRECTORY_CATALOG.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/DOCUMENT_REGISTER.json"><code>docs/DOCUMENT_REGISTER.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/FILE_CATALOG.md"><code>docs/FILE_CATALOG.md</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/GIT_DIRECTORIES.md"><code>docs/GIT_DIRECTORIES.md</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/GIT_FILES.md"><code>docs/GIT_FILES.md</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/GIT_TREE.json"><code>docs/GIT_TREE.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/OBJECT_FIELDS.md"><code>docs/OBJECT_FIELDS.md</code></a></td><td>Документация</td></tr>
@@ -128,6 +135,10 @@
 <tr><td><a href="../tools/check-canonical.php"><code>tools/check-canonical.php</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check-demo.php"><code>tools/check-demo.php</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check.py"><code>tools/check.py</code></a></td><td>Инструмент сопровождения</td></tr>
+<tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Инструмент сопровождения</td></tr>
+
+<tr><td><a href="../tools/refresh_repository_catalog.py"><code>tools/refresh_repository_catalog.py</code></a></td><td>Инструмент сопровождения</td></tr>
+<tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../web/.htaccess"><code>web/.htaccess</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/admin-login.php"><code>web/admin-login.php</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/admin/index.php"><code>web/admin/index.php</code></a></td><td>Веб-приложение</td></tr>

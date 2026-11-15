@@ -14,3 +14,7 @@
 </tbody></table>
 
 [Все серверные компоненты](SOURCE_COMPONENTS.md) · [Все подразделы и поля анкеты объекта](OBJECT_FIELDS.md).
+
+## Текущее дерево Git
+
+[Все файлы и назначения](GIT_FILES.md) · [Все каталоги](GIT_DIRECTORIES.md) · [Машинный реестр](GIT_TREE.json). Каталог текущей ветки отделён от состава исторических релизов и рабочих данных. Пересчёт: `python tools/refresh_repository_catalog.py`.

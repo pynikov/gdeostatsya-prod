@@ -1,15 +1,23 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 556,
+  "files_count": 567,
   "directories_count_excluding_root": 26,
   "files": [
+    {
+      "path": ".editorconfig",
+      "category": "Описание и условия выпуска"
+    },
     {
       "path": ".gitattributes",
       "category": "Описание и условия выпуска"
     },
     {
       "path": ".github/workflows/checks.yml",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": ".github/workflows/publication.yml",
       "category": "Описание и условия выпуска"
     },
     {
@@ -126,6 +134,18 @@
     },
     {
       "path": "docs/FILE_CATALOG.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/GIT_DIRECTORIES.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/GIT_FILES.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/GIT_TREE.json",
       "category": "Документация"
     },
     {
@@ -502,6 +522,18 @@
     },
     {
       "path": "tools/check.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/check_publication.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/refresh_repository_catalog.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/security_public_values.json",
       "category": "Инструмент сопровождения"
     },
     {
@@ -2232,21 +2264,21 @@
   "directories": [
     {
       "path": ".",
-      "direct_files": 9,
+      "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 556
+      "recursive_files": 567
     },
     {
       "path": ".github",
       "direct_files": 0,
       "direct_directories": 1,
-      "recursive_files": 1
+      "recursive_files": 3
     },
     {
       "path": ".github/workflows",
-      "direct_files": 1,
+      "direct_files": 3,
       "direct_directories": 0,
-      "recursive_files": 1
+      "recursive_files": 3
     },
     {
       "path": "database",
@@ -2268,9 +2300,9 @@
     },
     {
       "path": "docs",
-      "direct_files": 17,
+      "direct_files": 20,
       "direct_directories": 2,
-      "recursive_files": 47
+      "recursive_files": 50
     },
     {
       "path": "docs/assets",
@@ -2304,9 +2336,9 @@
     },
     {
       "path": "tools",
-      "direct_files": 6,
+      "direct_files": 10,
       "direct_directories": 0,
-      "recursive_files": 6
+      "recursive_files": 10
     },
     {
       "path": "web",
