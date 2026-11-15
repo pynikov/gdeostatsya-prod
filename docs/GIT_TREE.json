@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "1c5f9b8ec84b0d5121e65b40ed666c52666ce30c7bc9e8fe82d80f958db70ddf",
+  "pathset_sha256": "452b141c9842c3116fbaaa2ae2939030a7c89b603e35492a828ce36b5495415c",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -50,17 +50,29 @@
     "docs/SOURCE_COMPONENTS.md",
     "docs/THIRD_PARTY.md",
     "docs/assets/gdeostatsya-mark.svg",
+    "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
+    "docs/assets/menu/02-mobile.svg",
     "docs/assets/menu/02.svg",
+    "docs/assets/menu/03-mobile.svg",
     "docs/assets/menu/03.svg",
+    "docs/assets/menu/04-mobile.svg",
     "docs/assets/menu/04.svg",
+    "docs/assets/menu/05-mobile.svg",
     "docs/assets/menu/05.svg",
+    "docs/assets/menu/06-mobile.svg",
     "docs/assets/menu/06.svg",
+    "docs/assets/menu/07-mobile.svg",
     "docs/assets/menu/07.svg",
+    "docs/assets/menu/08-mobile.svg",
     "docs/assets/menu/08.svg",
+    "docs/assets/menu/09-mobile.svg",
     "docs/assets/menu/09.svg",
+    "docs/assets/menu/10-mobile.svg",
     "docs/assets/menu/10.svg",
+    "docs/assets/menu/11-mobile.svg",
     "docs/assets/menu/11.svg",
+    "docs/assets/menu/12-mobile.svg",
     "docs/assets/menu/12.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
@@ -580,7 +592,7 @@
     "web/save-property.php",
     "web/upload-handler.php"
   ],
-  "file_count": 579,
+  "file_count": 591,
   "directory_count": 27,
   "directories": [
     ".github",
@@ -654,7 +666,7 @@
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 12,
+      "direct_files": 24,
       "direct_subdirectories": 0
     },
     {

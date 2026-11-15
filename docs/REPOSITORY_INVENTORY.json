@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 579,
+  "files_count": 591,
   "directories_count_excluding_root": 27,
   "files": [
     {
@@ -193,7 +193,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/01-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/01.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/02-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -201,7 +209,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/03-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/03.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/04-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -209,7 +225,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/05-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/05.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/06-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -217,7 +241,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/07-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/07.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/08-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -225,7 +257,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/09-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/09.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/10-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -233,7 +273,15 @@
       "category": "Иллюстрация или исходный логотип"
     },
     {
+      "path": "docs/assets/menu/11-mobile.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
       "path": "docs/assets/menu/11.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/menu/12-mobile.svg",
       "category": "Иллюстрация или исходный логотип"
     },
     {
@@ -2314,7 +2362,7 @@
       "path": ".",
       "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 579
+      "recursive_files": 591
     },
     {
       "path": ".github",
@@ -2350,19 +2398,19 @@
       "path": "docs",
       "direct_files": 20,
       "direct_directories": 2,
-      "recursive_files": 62
+      "recursive_files": 74
     },
     {
       "path": "docs/assets",
       "direct_files": 6,
       "direct_directories": 3,
-      "recursive_files": 38
+      "recursive_files": 50
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 12,
+      "direct_files": 24,
       "direct_directories": 0,
-      "recursive_files": 12
+      "recursive_files": 24
     },
     {
       "path": "docs/assets/technology-logos",

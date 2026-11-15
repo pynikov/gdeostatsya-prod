@@ -43,7 +43,7 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "c2e64adfd21d8e305641976dd199e341f7a235dc5c50bfe309e33f1b872c2527"
+      "sha256": "18480e7adfa1c4d17699e7aafec134cfb1f655fa2c7750c2e281c5d22cb2523e"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -95,11 +95,11 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "380433f07e34bd8bcd6f96b4c375f16f7cfc30d5db9313471cff36d11ff1b833"
+      "sha256": "4f40845b0c78d0f6a685d9ae225673000b07554bf77bd9716de64cb46d3efc26"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "2c1c7afe27bc6dc0490e73a00f9d2006f04f84fb60da6c7ec709e9d47989ad8a"
+      "sha256": "c0ddffc557576f81befd677d6644ebd8a4a9e09d3eb66aed57341dac54dec63e"
     },
     {
       "path": "docs/INDEX.md",
@@ -139,7 +139,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ef9e2b5d3392f64a3b6f75d99a9ecf7fb61ed5c8481b6b7dec1a434a4827752e"
+      "sha256": "9eeac5b1fe886e7b3c4b69e547cc4dc8028f960e92b1592c2d11d0c61f8ff66e"
     },
     {
       "path": "VERSION",
