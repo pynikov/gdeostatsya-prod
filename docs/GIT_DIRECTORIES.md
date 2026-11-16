@@ -1,6 +1,6 @@
 # Полное дерево каталогов Git
 
-Текущее дерево ветки main: 588 файлов · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 593 файла · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 Прямые количества относятся только к непосредственным файлам и подкаталогам текущей строки. Полный машинный список: [GIT_TREE.json](GIT_TREE.json).
 
@@ -11,9 +11,9 @@
 <tr><td><a href="../database"><code>database</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../deploy"><code>deploy</code></a></td><td>3</td><td>1</td></tr>
 <tr><td><a href="../deploy/errors"><code>deploy/errors</code></a></td><td>8</td><td>0</td></tr>
-<tr><td><a href="../docs"><code>docs</code></a></td><td>20</td><td>2</td></tr>
+<tr><td><a href="../docs"><code>docs</code></a></td><td>21</td><td>2</td></tr>
 <tr><td><a href="../docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
-<tr><td><a href="../docs/assets/menu"><code>docs/assets/menu</code></a></td><td>24</td><td>0</td></tr>
+<tr><td><a href="../docs/assets/menu"><code>docs/assets/menu</code></a></td><td>28</td><td>0</td></tr>
 <tr><td><a href="../docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="../docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="../docs/licenses"><code>docs/licenses</code></a></td><td>4</td><td>0</td></tr>

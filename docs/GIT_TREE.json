@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "d65be6ceb1addfafe890cb102316012b50fd893e12f600c5ffca5eb1839bba30",
+  "pathset_sha256": "a54f51fc5a2df5e5b8e76121308fcb0330b207d6808a47052b9f2a973e20d5f6",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -49,6 +49,7 @@
     "docs/SHA256SUMS.txt",
     "docs/SOURCE_COMPONENTS.md",
     "docs/THIRD_PARTY.md",
+    "docs/USER_GUIDE.md",
     "docs/assets/gdeostatsya-mark.svg",
     "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
@@ -74,6 +75,10 @@
     "docs/assets/menu/11.svg",
     "docs/assets/menu/12-mobile.svg",
     "docs/assets/menu/12.svg",
+    "docs/assets/menu/demo-mobile.svg",
+    "docs/assets/menu/demo.svg",
+    "docs/assets/menu/install-mobile.svg",
+    "docs/assets/menu/install.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
     "docs/assets/readme-server-architecture.svg",
@@ -592,7 +597,7 @@
     "web/save-property.php",
     "web/upload-handler.php"
   ],
-  "file_count": 588,
+  "file_count": 593,
   "directory_count": 27,
   "directories": [
     ".github",
@@ -656,7 +661,7 @@
     },
     {
       "path": "docs",
-      "direct_files": 20,
+      "direct_files": 21,
       "direct_subdirectories": 2
     },
     {
@@ -666,7 +671,7 @@
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 24,
+      "direct_files": 28,
       "direct_subdirectories": 0
     },
     {

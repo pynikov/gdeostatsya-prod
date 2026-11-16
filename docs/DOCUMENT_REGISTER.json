@@ -43,7 +43,7 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "17670ae20ae11a0c0ec84616a45fbff28b7be64a7d1993a425a29f7d3ffd3901"
+      "sha256": "c07b915a34c0284184462b3107e6083a89259290423e19dc07ada72a95e6159c"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -95,15 +95,23 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "d7d7594c4f1f8e33e9afe72861886eb4c20f308dc103c8c284b75694df2ec316"
+      "sha256": "085a36d7888667661d162abe0e6627d7f5866c0917f9bb959121866803e69533"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "b9158b266fc4cd0261c28b1e5653a7683784c66bd004c7e1f0f1da51d1239a49"
+      "sha256": "9b423815336bd551f678c09bd70d9f9bb30eaa4c8c2b4b562eca25858000d095"
+    },
+    {
+      "path": "docs/GIT_DIRECTORIES.md",
+      "sha256": "1dda5cf13ce6e5f528a64b65ab459d1294b682052c7f39b3a69f961dcf32242f"
+    },
+    {
+      "path": "docs/GIT_FILES.md",
+      "sha256": "67e7051a2f99f98a3ac07473e1c18bd0ada640f844859a9b1263086906d3498b"
     },
     {
       "path": "docs/INDEX.md",
-      "sha256": "eaf4213b247526dcd7c3dfa0732af4404e4dc46f41dc17658916ae2c062a81de"
+      "sha256": "df0a8c0664d1becc277456f79d0bd93af3f76fddd97f98abd9d4033502864cc0"
     },
     {
       "path": "docs/INSTALL.md",
@@ -130,6 +138,10 @@
       "sha256": "6752eb55c522a5269530c7b248bbbb2f449ef5948a7ad943bb17ced4ca7936d5"
     },
     {
+      "path": "docs/USER_GUIDE.md",
+      "sha256": "3aae532022719c69f7d3e2c04d09b34d7cec370b48a097bcd076418c295b8ba7"
+    },
+    {
       "path": "LICENSE",
       "sha256": "85eab917b82cc13ed7ce5f91052d71af89a01521ca9d4dd80c0e88e6ecdc9750"
     },
@@ -139,7 +151,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "87f02d59afb60412b8d4f342fef97862487ed5177cc12dd4bfbef132c9c89579"
+      "sha256": "d22313f393e58f4094508b76a0e2cbabf47e1f7443d63555f0c81f24e8e6b7be"
     },
     {
       "path": "VERSION",

@@ -18,7 +18,7 @@ for rel in paths:
             if not target or re.match(r'^[a-z]+:',target):continue
             dest=(p.parent/urllib.parse.unquote(target)).resolve()
             if not dest.is_relative_to(root) or not dest.exists():errors.append(rel+' → '+target)
-readme=(root/'README.md').read_text(encoding='utf8');assert len(re.findall(r'^## ',readme,re.M))==11
+readme=(root/'README.md').read_text(encoding='utf8');assert len(re.findall(r'^## ',readme,re.M))==14
 for tag in re.findall(r'<table\b[^>]*>',readme):
     if 'width="100%"' not in tag:errors.append('Ширина таблицы README')
 catalog=json.loads((root/'database/catalog.json').read_text());assert len(catalog['tables'])==17 and sum(catalog['tables'].values())==7170

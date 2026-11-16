@@ -1,6 +1,6 @@
 # Полный файловый реестр Git
 
-Текущее дерево ветки main: 588 файлов · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 593 файла · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 <table width="100%"><thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и правила пробелов.</td></tr>
@@ -49,6 +49,7 @@
 <tr><td><a href="../docs/SHA256SUMS.txt"><code>docs/SHA256SUMS.txt</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/SOURCE_COMPONENTS.md"><code>docs/SOURCE_COMPONENTS.md</code></a></td><td>Компоненты приложения.</td></tr>
 <tr><td><a href="../docs/THIRD_PARTY.md"><code>docs/THIRD_PARTY.md</code></a></td><td>Сторонние материалы.</td></tr>
+<tr><td><a href="../docs/USER_GUIDE.md"><code>docs/USER_GUIDE.md</code></a></td><td>Поиск жилья и просмотр поездок.</td></tr>
 <tr><td><a href="../docs/assets/gdeostatsya-mark.svg"><code>docs/assets/gdeostatsya-mark.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
@@ -74,6 +75,10 @@
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/demo-mobile.svg"><code>docs/assets/menu/demo-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/demo.svg"><code>docs/assets/menu/demo.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/install-mobile.svg"><code>docs/assets/menu/install-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/install.svg"><code>docs/assets/menu/install.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>

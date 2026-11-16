@@ -1,5 +1,7 @@
 # Документация ГдеОстаться
 
+[Руководство пользователя](USER_GUIDE.md) — поиск жилья и просмотр поездок.
+
 <table width="100%"><thead><tr><th align="left" width="330">Документ</th><th align="left" width="670">Содержание</th></tr></thead><tbody>
 <tr><td><a href="INSTALL.md">Установка</a></td><td>Импорт базы, конфигурация PHP и Nginx</td></tr>
 <tr><td><a href="DEMO.md">Демонстрация</a></td><td>Выбор кабинета и состав данных</td></tr>

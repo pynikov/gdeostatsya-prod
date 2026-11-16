@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **588**. Каталогов без корня: **27**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **593**. Каталогов без корня: **27**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -49,6 +49,7 @@
 <tr><td><a href="../docs/SHA256SUMS.txt"><code>docs/SHA256SUMS.txt</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/SOURCE_COMPONENTS.md"><code>docs/SOURCE_COMPONENTS.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/THIRD_PARTY.md"><code>docs/THIRD_PARTY.md</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/USER_GUIDE.md"><code>docs/USER_GUIDE.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/assets/gdeostatsya-mark.svg"><code>docs/assets/gdeostatsya-mark.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
@@ -74,6 +75,10 @@
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/menu/demo-mobile.svg"><code>docs/assets/menu/demo-mobile.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/menu/demo.svg"><code>docs/assets/menu/demo.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/menu/install-mobile.svg"><code>docs/assets/menu/install-mobile.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
+<tr><td><a href="../docs/assets/menu/install.svg"><code>docs/assets/menu/install.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
