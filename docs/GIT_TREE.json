@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "452b141c9842c3116fbaaa2ae2939030a7c89b603e35492a828ce36b5495415c",
+  "pathset_sha256": "d65be6ceb1addfafe890cb102316012b50fd893e12f600c5ffca5eb1839bba30",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -592,7 +592,7 @@
     "web/save-property.php",
     "web/upload-handler.php"
   ],
-  "file_count": 591,
+  "file_count": 588,
   "directory_count": 27,
   "directories": [
     ".github",
@@ -626,7 +626,7 @@
   "directory_rows": [
     {
       "path": ".",
-      "direct_files": 11,
+      "direct_files": 10,
       "direct_subdirectories": 7
     },
     {
@@ -636,7 +636,7 @@
     },
     {
       "path": ".github/workflows",
-      "direct_files": 3,
+      "direct_files": 2,
       "direct_subdirectories": 0
     },
     {
@@ -691,7 +691,7 @@
     },
     {
       "path": "tools",
-      "direct_files": 10,
+      "direct_files": 9,
       "direct_subdirectories": 0
     },
     {

@@ -1,13 +1,13 @@
 # Полное дерево каталогов Git
 
-Текущее дерево ветки main: 591 файл · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 588 файлов · 27 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 Прямые количества относятся только к непосредственным файлам и подкаталогам текущей строки. Полный машинный список: [GIT_TREE.json](GIT_TREE.json).
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="../."><code>.</code></a></td><td>11</td><td>7</td></tr>
+<tr><td><a href="../."><code>.</code></a></td><td>10</td><td>7</td></tr>
 <tr><td><a href="../.github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>2</td><td>0</td></tr>
 <tr><td><a href="../database"><code>database</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../deploy"><code>deploy</code></a></td><td>3</td><td>1</td></tr>
 <tr><td><a href="../deploy/errors"><code>deploy/errors</code></a></td><td>8</td><td>0</td></tr>
@@ -18,7 +18,7 @@
 <tr><td><a href="../docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="../docs/licenses"><code>docs/licenses</code></a></td><td>4</td><td>0</td></tr>
 <tr><td><a href="../screenshots"><code>screenshots</code></a></td><td>48</td><td>0</td></tr>
-<tr><td><a href="../tools"><code>tools</code></a></td><td>10</td><td>0</td></tr>
+<tr><td><a href="../tools"><code>tools</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="../web"><code>web</code></a></td><td>13</td><td>10</td></tr>
 <tr><td><a href="../web/admin"><code>web/admin</code></a></td><td>2</td><td>0</td></tr>
 <tr><td><a href="../web/api"><code>web/api</code></a></td><td>8</td><td>0</td></tr>
