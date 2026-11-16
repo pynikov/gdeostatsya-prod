@@ -22,7 +22,7 @@ def category(path):
  if path.startswith('docs/assets/'):return 'Иллюстрация или исходный логотип'
  if path.startswith('docs/'):return 'Документация'
  return 'Описание и условия выпуска'
-def write(path,text):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(responsive_tables(text) if path.suffix=='.md' else text,encoding='utf8',newline='\n')
+def write(path,text):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(responsive_tables(text,path) if path.suffix=='.md' else text,encoding='utf8',newline='\n')
 paths=collect();dirs={'.'}
 for path in paths:
  for parent in Path(path).parents:

@@ -9,11 +9,11 @@
 
 Администраторы. Записей: 1.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>usern<wbr>ame</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>50)</td><td align="left" valign="top" width="50%">UNI · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>username</code></td><td align="left" valign="top" width="67%">varchar(50) · UNI · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>password</code></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
 </tbody></table>
 
 <a id="booking_messages"></a>
@@ -22,17 +22,17 @@
 
 Сообщения заявок. Записей: 898.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>booki<wbr>ng_<wbr>reque<wbr>st_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>sender_<wbr>type</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;guest&#x27;,<wbr>&#x27;owner&#x27;)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>sender_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>message</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>attac<wbr>hment<wbr>_<wbr>path</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>500)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>attac<wbr>hment<wbr>_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>read</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>read_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="booking_request_id">booki…id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="sender_type">sender type</a></td><td align="left" valign="top" width="67%">enum(&#x27;guest&#x27;, &#x27;owner&#x27;) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>sender_id</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="attachment_path">attac…th</a></td><td align="left" valign="top" width="67%">varchar(500) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="attachment_name">attac…me</a></td><td align="left" valign="top" width="67%">varchar(255) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_read</code></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>read_at</code></td><td align="left" valign="top" width="67%">timestamp · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
 </tbody></table>
 
 <a id="booking_requests"></a>
@@ -41,25 +41,25 @@
 
 Заявки на размещение. Записей: 300.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>in_<wbr>desired</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>out_<wbr>desired</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guests_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>initi<wbr>al_<wbr>message</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;new&#x27;,<wbr>&#x27;in_<wbr>discu<wbr>ssion&#x27;,<wbr>&#x27;confi<wbr>rmed&#x27;,<wbr>&#x27;cance<wbr>lled&#x27;,<wbr>&#x27;compl<wbr>eted&#x27;)</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>unread_<wbr>by_<wbr>guest</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>unread_<wbr>by_<wbr>owner</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>last_<wbr>messa<wbr>ge_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>adults_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>child<wbr>ren_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>expir<wbr>es_<wbr>at</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>confi<wbr>rmed_<wbr>at</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>payme<wbr>nt_<wbr>deadl<wbr>ine</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guest_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_in_desired">check…ed</a></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_out_desired">check…ed</a></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guests_count">guest…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="initial_message">initi…ge</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;new&#x27;, &#x27;in_discussion&#x27;, &#x27;confirmed&#x27;, &#x27;cancelled&#x27;, &#x27;completed&#x27;) · MUL · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="unread_by_guest">unrea…st</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="unread_by_owner">unrea…er</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="last_message_at">last_…at</a></td><td align="left" valign="top" width="67%">timestamp · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="adults_count">adult…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="children_count">child…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="expires_at">expires at</a></td><td align="left" valign="top" width="67%">datetime · MUL · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="confirmed_at">confi…at</a></td><td align="left" valign="top" width="67%">datetime · MUL · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="payment_deadline">payme…ne</a></td><td align="left" valign="top" width="67%">datetime · MUL · NULL</td></tr>
 </tbody></table>
 
 <a id="booking_requests_extended"></a>
@@ -68,42 +68,42 @@
 
 Дополнительные поля заявок. Записей: 300.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>in_<wbr>desired</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>out_<wbr>desired</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guests_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>initi<wbr>al_<wbr>message</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;new&#x27;,<wbr>&#x27;in_<wbr>discu<wbr>ssion&#x27;,<wbr>&#x27;confi<wbr>rmed&#x27;,<wbr>&#x27;cance<wbr>lled&#x27;,<wbr>&#x27;compl<wbr>eted&#x27;)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>unread_<wbr>by_<wbr>guest</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>unread_<wbr>by_<wbr>owner</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>last_<wbr>messa<wbr>ge_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>adults_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>child<wbr>ren_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>expir<wbr>es_<wbr>at</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>confi<wbr>rmed_<wbr>at</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>payme<wbr>nt_<wbr>deadl<wbr>ine</code></td><td align="left" valign="top" width="25%">datet<wbr>ime</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>city</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>first_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>last_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>email</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>phone</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>20)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>owner_<wbr>first_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>owner_<wbr>last_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>owner_<wbr>email</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>in_<wbr>forma<wbr>tted</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>10)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>out_<wbr>forma<wbr>tted</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>10)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>forma<wbr>tted</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>21)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>expir<wbr>es_<wbr>forma<wbr>tted</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>21)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>payme<wbr>nt_<wbr>deadl<wbr>ine_<wbr>forma<wbr>tted</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>21)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>nights_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>total_<wbr>guests</code></td><td align="left" valign="top" width="25%">bigint</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>effec<wbr>tive_<wbr>status</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>15)</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guest_id</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_in_desired">check…ed</a></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_out_desired">check…ed</a></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guests_count">guest…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="initial_message">initi…ge</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;new&#x27;, &#x27;in_discussion&#x27;, &#x27;confirmed&#x27;, &#x27;cancelled&#x27;, &#x27;completed&#x27;) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="unread_by_guest">unrea…st</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="unread_by_owner">unrea…er</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="last_message_at">last_…at</a></td><td align="left" valign="top" width="67%">timestamp · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="adults_count">adult…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="children_count">child…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="expires_at">expires at</a></td><td align="left" valign="top" width="67%">datetime · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="confirmed_at">confi…at</a></td><td align="left" valign="top" width="67%">datetime · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="payment_deadline">payme…ne</a></td><td align="left" valign="top" width="67%">datetime · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_name">prope…me</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>city</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="first_name">first name</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_name</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_email">guest email</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_phone">guest phone</a></td><td align="left" valign="top" width="67%">varchar(20) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="owner_first_name">owner…me</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="owner_last_name">owner…me</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="owner_email">owner email</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_in_formatted">check…ed</a></td><td align="left" valign="top" width="67%">varchar(10) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="check_out_formatted">check…ed</a></td><td align="left" valign="top" width="67%">varchar(10) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_formatted">creat…ed</a></td><td align="left" valign="top" width="67%">varchar(21) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="expires_formatted">expir…ed</a></td><td align="left" valign="top" width="67%">varchar(21) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="payment_deadline_formatted">payme…ed</a></td><td align="left" valign="top" width="67%">varchar(21) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="nights_count">night…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="total_guests">total…ts</a></td><td align="left" valign="top" width="67%">bigint · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="effective_status">effec…us</a></td><td align="left" valign="top" width="67%">varchar(15) · NULL</td></tr>
 </tbody></table>
 
 <a id="bookings"></a>
@@ -112,20 +112,20 @@
 
 История бронирований. Записей: 300.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>email</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>phone</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>20)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>in</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>out</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guests_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>total_<wbr>price</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>10,<wbr>2)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;pending&#x27;,<wbr>&#x27;confi<wbr>rmed&#x27;,<wbr>&#x27;cance<wbr>lled&#x27;,<wbr>&#x27;compl<wbr>eted&#x27;)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>booki<wbr>ng_<wbr>reque<wbr>st_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_name">guest name</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_email">guest email</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_phone">guest phone</a></td><td align="left" valign="top" width="67%">varchar(20) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>check_in</code></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>check_out</code></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guests_count">guest…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="total_price">total price</a></td><td align="left" valign="top" width="67%">decimal(10,2) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;pending&#x27;, &#x27;confirmed&#x27;, &#x27;cancelled&#x27;, &#x27;completed&#x27;) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="booking_request_id">booki…id</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
 </tbody></table>
 
 <a id="chat_conversations"></a>
@@ -134,15 +134,15 @@
 
 Диалоги. Записей: 300.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>owner_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;active&#x27;,<wbr>&#x27;closed&#x27;)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>booki<wbr>ng_<wbr>reque<wbr>st_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guest_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>owner_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;active&#x27;, &#x27;closed&#x27;) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="booking_request_id">booki…id</a></td><td align="left" valign="top" width="67%">int · MUL · NULL</td></tr>
 </tbody></table>
 
 <a id="chat_messages"></a>
@@ -151,14 +151,14 @@
 
 Сообщения диалогов. Записей: 898.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>conve<wbr>rsati<wbr>on_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>sender_<wbr>type</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;guest&#x27;,<wbr>&#x27;owner&#x27;)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>sender_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>message</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>read</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="conversation_id">conve…id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="sender_type">sender type</a></td><td align="left" valign="top" width="67%">enum(&#x27;guest&#x27;, &#x27;owner&#x27;) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>sender_id</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_read</code></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
 </tbody></table>
 
 <a id="favorites"></a>
@@ -167,11 +167,11 @@
 
 Избранное. Записей: 195.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guest_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
 </tbody></table>
 
 <a id="guest_reviews"></a>
@@ -180,14 +180,14 @@
 
 Отзывы гостей. Записей: 52.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>rating</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>review_<wbr>text</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>guest_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>rating</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="review_text">review text</a></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
 </tbody></table>
 
 <a id="guests"></a>
@@ -196,21 +196,21 @@
 
 Гости. Записей: 39.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>first_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>last_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>middle_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>email</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">UNI · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>phone</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>20)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>citiz<wbr>enshi<wbr>p</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passp<wbr>ort_<wbr>series</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>10)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passp<wbr>ort_<wbr>number</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>20)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>birth_<wbr>date</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord_<wbr>hash</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="first_name">first name</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_name</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="middle_name">middle name</a></td><td align="left" valign="top" width="67%">varchar(100) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%">varchar(255) · UNI · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>phone</code></td><td align="left" valign="top" width="67%">varchar(20) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>citizenship</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="passport_series">passp…es</a></td><td align="left" valign="top" width="67%">varchar(10) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="passport_number">passp…er</a></td><td align="left" valign="top" width="67%">varchar(20) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="birth_date">birth date</a></td><td align="left" valign="top" width="67%">date · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="password_hash">passw…sh</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active</code></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
 </tbody></table>
 
 <a id="owners"></a>
@@ -219,19 +219,19 @@
 
 Собственники. Записей: 4.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>email</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">UNI · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>first_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>last_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>phone</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>20)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>compa<wbr>ny_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>inn</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>12)</td><td align="left" valign="top" width="50%">UNI · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>verif<wbr>ied</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;active&#x27;,<wbr>&#x27;pending&#x27;,<wbr>&#x27;blocked&#x27;)</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%">varchar(255) · UNI · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>password</code></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="first_name">first name</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_name</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>phone</code></td><td align="left" valign="top" width="67%">varchar(20) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="company_name">compa…me</a></td><td align="left" valign="top" width="67%">varchar(255) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>inn</code></td><td align="left" valign="top" width="67%">varchar(12) · UNI · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="is_verified">is verified</a></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;active&#x27;, &#x27;pending&#x27;, &#x27;blocked&#x27;) · NULL</td></tr>
 </tbody></table>
 
 <a id="properties"></a>
@@ -240,73 +240,73 @@
 
 Объекты размещения. Записей: 313.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>owner_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>slug</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">UNI · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>name_<wbr>en</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>type</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;hotel&#x27;,<wbr>&#x27;apart<wbr>ment&#x27;,<wbr>&#x27;apart-<wbr>hotel&#x27;,<wbr>&#x27;guest<wbr>house&#x27;,<wbr>&#x27;hostel&#x27;,<wbr>&#x27;villa&#x27;,<wbr>&#x27;cottage&#x27;,<wbr>&#x27;camping&#x27;,<wbr>&#x27;sanat<wbr>orium&#x27;,<wbr>&#x27;pension&#x27;)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>offic<wbr>ial_<wbr>stars</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>regis<wbr>try_<wbr>number</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>openi<wbr>ng_<wbr>year</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>floors_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>rooms_<wbr>total</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>staff_<wbr>langu<wbr>ages</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>has_<wbr>recep<wbr>tion</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>recep<wbr>tion_<wbr>hours</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>50)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>self_<wbr>check<wbr>in_<wbr>enabled</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>self_<wbr>check<wbr>in_<wbr>instr<wbr>uctio<wbr>ns</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>address</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>city</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>region</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>latit<wbr>ude</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>10,<wbr>8)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>longi<wbr>tude</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>11,<wbr>8)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>rooms_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>price_<wbr>per_<wbr>night</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>10,<wbr>2)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ameni<wbr>ties</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>images</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;draft&#x27;,<wbr>&#x27;pending&#x27;,<wbr>&#x27;active&#x27;,<wbr>&#x27;blocked&#x27;)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>phones</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>emails</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>website</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>500)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>messe<wbr>ngers</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>socials</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>country</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>region</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>200)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>city</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>200)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>street</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>300)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>house</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>50)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>addre<wbr>ss_<wbr>postal_<wbr>code</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>10)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>dista<wbr>nce_<wbr>to_<wbr>center</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>5,<wbr>2)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>poi_<wbr>list</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>nearby_<wbr>list</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>parki<wbr>ng_<wbr>data</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>price_<wbr>from_<wbr>rub</code></td><td align="left" valign="top" width="25%">decimal<wbr>(<wbr>10,<wbr>2)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>touri<wbr>st_<wbr>tax</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>payme<wbr>nt_<wbr>condi<wbr>tions</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>payme<wbr>nt_<wbr>methods</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>room_<wbr>categ<wbr>ories</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>outle<wbr>ts_<wbr>count</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>outlets</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>break<wbr>fast</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>room_<wbr>service</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>banqu<wbr>et_<wbr>cater<wbr>ing</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>servi<wbr>ces_<wbr>infra<wbr>struc<wbr>ture</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>short_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>full_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>gallery</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>check<wbr>in_<wbr>check<wbr>out</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>early_<wbr>late_<wbr>policy</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>child<wbr>ren_<wbr>extra_<wbr>beds</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>pets_<wbr>policy</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>docum<wbr>ents</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>cance<wbr>llati<wbr>on_<wbr>prepa<wbr>yment</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>depos<wbr>its_<wbr>fees</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>source_<wbr>notes</code></td><td align="left" valign="top" width="25%">json</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>owner_id</code></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>name</code></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>slug</code></td><td align="left" valign="top" width="67%">varchar(255) · UNI · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>name_en</code></td><td align="left" valign="top" width="67%">varchar(255) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>description</code></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>type</code></td><td align="left" valign="top" width="67%">enum(&#x27;hotel&#x27;, &#x27;apartment&#x27;, &#x27;apart-hotel&#x27;, &#x27;guesthouse&#x27;, &#x27;hostel&#x27;, &#x27;villa&#x27;, &#x27;cottage&#x27;, &#x27;camping&#x27;, &#x27;sanatorium&#x27;, &#x27;pension&#x27;) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="official_stars">offic…rs</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="registry_number">regis…er</a></td><td align="left" valign="top" width="67%">varchar(100) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="opening_year">openi…ar</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="floors_count">floor…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="rooms_total">rooms total</a></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="staff_languages">staff…es</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="has_reception">has_r…on</a></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="reception_hours">recep…rs</a></td><td align="left" valign="top" width="67%">varchar(50) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="self_checkin_enabled">self_…ed</a></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="self_checkin_instructions">self_…ns</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>address</code></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>city</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>region</code></td><td align="left" valign="top" width="67%">varchar(100) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>latitude</code></td><td align="left" valign="top" width="67%">decimal(10,8) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>longitude</code></td><td align="left" valign="top" width="67%">decimal(11,8) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="rooms_count">rooms count</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="price_per_night">price…ht</a></td><td align="left" valign="top" width="67%">decimal(10,2) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>amenities</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>images</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">enum(&#x27;draft&#x27;, &#x27;pending&#x27;, &#x27;active&#x27;, &#x27;blocked&#x27;) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>phones</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>emails</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>website</code></td><td align="left" valign="top" width="67%">varchar(500) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>messengers</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>socials</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_country">addre…ry</a></td><td align="left" valign="top" width="67%">varchar(100) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_region">addre…on</a></td><td align="left" valign="top" width="67%">varchar(200) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_city">addre…ty</a></td><td align="left" valign="top" width="67%">varchar(200) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_street">addre…et</a></td><td align="left" valign="top" width="67%">varchar(300) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_house">addre…se</a></td><td align="left" valign="top" width="67%">varchar(50) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="address_postal_code">addre…de</a></td><td align="left" valign="top" width="67%">varchar(10) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="distance_to_center">dista…er</a></td><td align="left" valign="top" width="67%">decimal(5,2) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>poi_list</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="nearby_list">nearby list</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="parking_data">parki…ta</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="price_from_rub">price…ub</a></td><td align="left" valign="top" width="67%">decimal(10,2) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="tourist_tax">tourist tax</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="payment_conditions">payme…ns</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="payment_methods">payme…ds</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="room_categories">room_…es</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="outlets_count">outle…nt</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>outlets</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>breakfast</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="room_service">room_…ce</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="banquet_catering">banqu…ng</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="services_infrastructure">servi…re</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="short_description">short…on</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="full_description">full_…on</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>gallery</code></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="checkin_checkout">check…ut</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="early_late_policy">early…cy</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="children_extra_beds">child…ds</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="pets_policy">pets policy</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_documents">guest…ts</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="cancellation_prepayment">cance…nt</a></td><td align="left" valign="top" width="67%">longtext · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="deposits_fees">depos…es</a></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="source_notes">sourc…es</a></td><td align="left" valign="top" width="67%">json · NULL</td></tr>
 </tbody></table>
 
 <a id="property_blocks"></a>
@@ -315,14 +315,14 @@
 
 Десять разделов анкеты объекта. Записей: 3130.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>block_<wbr>number</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>block_<wbr>data</code></td><td align="left" valign="top" width="25%">longt<wbr>ext</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>compl<wbr>eted</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="block_number">block…er</a></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="block_data">block data</a></td><td align="left" valign="top" width="67%">longtext · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="is_completed">is_co…ed</a></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
 </tbody></table>
 
 <a id="property_images"></a>
@@ -331,19 +331,19 @@
 
 Фотографии и обложки. Записей: 345.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>filen<wbr>ame</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>origi<wbr>nal_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>file_<wbr>path</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>500)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>file_<wbr>size</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>mime_<wbr>type</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>sort_<wbr>order</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>caption</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>cover</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>filename</code></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="original_name">origi…me</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>file_path</code></td><td align="left" valign="top" width="67%">varchar(500) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>file_size</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>mime_type</code></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="sort_order">sort order</a></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>caption</code></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_cover</code></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
 </tbody></table>
 
 <a id="reviews"></a>
@@ -352,15 +352,15 @@
 
 Отзывы объектов. Записей: 52.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prope<wbr>rty_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>booki<wbr>ng_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">MUL · NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>guest_<wbr>name</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>255)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>rating</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>comment</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>appro<wbr>ved</code></td><td align="left" valign="top" width="25%">tinyint<wbr>(<wbr>1)</td><td align="left" valign="top" width="50%">NULL</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="property_id">property id</a></td><td align="left" valign="top" width="67%">int · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="booking_id">booking id</a></td><td align="left" valign="top" width="67%">int · MUL · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="guest_name">guest name</a></td><td align="left" valign="top" width="67%">varchar(255) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>rating</code></td><td align="left" valign="top" width="67%">int · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>comment</code></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="is_approved">is approved</a></td><td align="left" valign="top" width="67%">tinyint(1) · NULL</td></tr>
 </tbody></table>
 
 <a id="system_settings"></a>
@@ -369,13 +369,13 @@
 
 Параметры сервиса. Записей: 4.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>setti<wbr>ng_<wbr>key</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">UNI · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>setti<wbr>ng_<wbr>value</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="setting_key">setting key</a></td><td align="left" valign="top" width="67%">varchar(100) · UNI · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="setting_value">setti…ue</a></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>description</code></td><td align="left" valign="top" width="67%">text · NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
 </tbody></table>
 
 <a id="user_settings"></a>
@@ -384,12 +384,12 @@
 
 Настройки пользователей. Записей: 39.
 
-<table width="100%"><thead><tr><th width="250" align="left">Столбец</th><th width="250" align="left">Тип</th><th width="500" align="left">Ключ и свой<wbr>ства</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">PRI · NOT NULL · auto_<wbr>incre<wbr>ment</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>user_<wbr>type</code></td><td align="left" valign="top" width="25%">enum<wbr>(<wbr>&#x27;guest&#x27;,<wbr>&#x27;owner&#x27;)</td><td align="left" valign="top" width="50%">MUL · NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="25%">int</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>setti<wbr>ng_<wbr>key</code></td><td align="left" valign="top" width="25%">varchar<wbr>(<wbr>100)</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>setti<wbr>ng_<wbr>value</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">NOT NULL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="25%">times<wbr>tamp</td><td align="left" valign="top" width="50%">NULL · DEFAU<wbr>LT_<wbr>GENER<wbr>ATED on update CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре&shy;деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%">int · PRI · NOT NULL · auto_increment</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_type</code></td><td align="left" valign="top" width="67%">enum(&#x27;guest&#x27;, &#x27;owner&#x27;) · MUL · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_id</code></td><td align="left" valign="top" width="67%">int · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="setting_key">setting key</a></td><td align="left" valign="top" width="67%">varchar(100) · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="setting_value">setti…ue</a></td><td align="left" valign="top" width="67%">text · NOT NULL</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="created_at">created at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="updated_at">updated at</a></td><td align="left" valign="top" width="67%">timestamp · NULL · DEFAULT_GENERATED on update CURRENT_TIMESTAMP</td></tr>
 </tbody></table>
