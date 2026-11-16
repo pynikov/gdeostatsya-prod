@@ -35,11 +35,11 @@ for directory in sorted(dirs,key=lambda p:(p!='.',p)):
  rows.append({'path':directory,'direct_files':direct_files,'direct_directories':direct_dirs,'recursive_files':recursive_files})
 record={'release':(ROOT/'VERSION').read_text().strip(),'count_basis':'Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.','files_count':len(paths),'directories_count_excluding_root':len(dirs)-1,'files':[{'path':p,'category':category(p)} for p in paths],'directories':rows}
 write(OUT,json.dumps(record,ensure_ascii=False,indent=2)+'\n')
-body='# Полный каталог файлов\n\nСостав выпуска '+record['release']+'. Файлов: **'+str(len(paths))+'**. Каталогов без корня: **'+str(len(dirs)-1)+'**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).\n\n<table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>\n'
-for p in paths:body+='<tr><td><a href="../'+html.escape(p,quote=True)+'"><code>'+html.escape(p)+'</code></a></td><td>'+category(p)+'</td></tr>\n'
+body='# Полный каталог файлов\n\nСостав выпуска '+record['release']+'. Файлов: **'+str(len(paths))+'**. Каталогов без корня: **'+str(len(dirs)-1)+'**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).\n\n<table width="100%"><thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead><tbody>\n'
+for p in paths:body+='<tr><td align="left" valign="top"><a href="../'+html.escape(p,quote=True)+'"><code>'+html.escape(p)+'</code></a></td><td align="left" valign="top">'+category(p)+'</td></tr>\n'
 write(DOC,body+'</tbody></table>\n')
-body='# Полный каталог папок\n\nПрямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.\n\n<table width="100%"><thead><tr><th width="550">Каталог</th><th width="150">Файлов напрямую</th><th width="150">Подкаталогов напрямую</th><th width="150">Файлов рекурсивно</th></tr></thead><tbody>\n'
-for row in rows:body+='<tr><td><code>'+html.escape(row['path'])+'</code></td><td>'+str(row['direct_files'])+'</td><td>'+str(row['direct_directories'])+'</td><td>'+str(row['recursive_files'])+'</td></tr>\n'
+body='# Полный каталог папок\n\nПрямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.\n\n<table width="100%"><thead><tr><th width="550" align="left">Каталог</th><th width="150" align="left">Файлов напрямую</th><th width="150" align="left">Подкаталогов напрямую</th><th width="150" align="left">Файлов рекурсивно</th></tr></thead><tbody>\n'
+for row in rows:body+='<tr><td align="left" valign="top"><code>'+html.escape(row['path'])+'</code></td><td align="right" valign="top">'+str(row['direct_files'])+'</td><td align="right" valign="top">'+str(row['direct_directories'])+'</td><td align="right" valign="top">'+str(row['recursive_files'])+'</td></tr>\n'
 write(DIRECTORIES,body+'</tbody></table>\n')
 def file_label(n):return 'файл' if n%10==1 and n%100!=11 else ('файла' if n%10 in [2,3,4] and n%100 not in [12,13,14] else 'файлов')
 readme=(ROOT/'README.md').read_text(encoding='utf8')
@@ -49,8 +49,8 @@ count=str(len(paths))+' '+file_label(len(paths));directory_count=str(len(dirs)-1
 section=re.sub(r'(Структура ГдеОстаться: )\d+ [^,]+, \d+ каталогов',lambda m:m[1]+count+', '+directory_count+' каталогов',section)
 section=re.sub(r'(\*\*Состав выпуска:\*\* )\d+ \S+ и \d+ каталогов',lambda m:m[1]+count+' и '+directory_count+' каталогов',section)
 section=re.sub(r'(📂 Все каталоги · )\d+ каталогов',lambda m:m[1]+directory_count+' каталогов',section)
-compact='<table width="100%"><thead><tr><th width="650">Каталог</th><th width="175">Файлов напрямую</th><th width="175">Подкаталогов напрямую</th></tr></thead><tbody>\n'
-for row in rows:compact+='<tr><td><code>'+html.escape(row['path'])+'</code></td><td>'+str(row['direct_files'])+'</td><td>'+str(row['direct_directories'])+'</td></tr>\n'
+compact='<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлов напрямую</th><th width="500" align="left">Подкаталогов напрямую</th></tr></thead><tbody>\n'
+for row in rows:compact+='<tr><td align="left" valign="top"><code>'+html.escape(row['path'])+'</code></td><td align="right" valign="top">'+str(row['direct_files'])+'</td><td align="right" valign="top">'+str(row['direct_directories'])+'</td></tr>\n'
 compact+='</tbody></table>'
 section=re.sub(r'<table\b.*?</table>',lambda m:compact,section,count=1,flags=re.S)
 write(ROOT/'README.md',readme[:start]+section+readme[end:])

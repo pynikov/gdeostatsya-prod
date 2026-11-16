@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "a54f51fc5a2df5e5b8e76121308fcb0330b207d6808a47052b9f2a973e20d5f6",
+  "pathset_sha256": "44b1e775dabc7b288a4adb37e0ca33ccdba608c4a67c6bb244508306a89a17ed",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -84,6 +84,8 @@
     "docs/assets/readme-server-architecture.svg",
     "docs/assets/readme-structure.svg",
     "docs/assets/readme-technologies.svg",
+    "docs/assets/technologies-mobile.svg",
+    "docs/assets/technologies.svg",
     "docs/assets/technology-logos/LICENSE",
     "docs/assets/technology-logos/SOURCE.json",
     "docs/assets/technology-logos/css3.svg",
@@ -597,7 +599,7 @@
     "web/save-property.php",
     "web/upload-handler.php"
   ],
-  "file_count": 593,
+  "file_count": 595,
   "directory_count": 27,
   "directories": [
     ".github",
@@ -666,7 +668,7 @@
     },
     {
       "path": "docs/assets",
-      "direct_files": 6,
+      "direct_files": 8,
       "direct_subdirectories": 3
     },
     {

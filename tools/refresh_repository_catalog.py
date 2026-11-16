@@ -11,9 +11,30 @@ FILES_PATH='docs/SOURCE_CATALOG.md' if SPECIAL else 'docs/GIT_FILES.md'
 TREE_PATH='docs/REPOSITORY_TREE.md' if SPECIAL else 'docs/GIT_DIRECTORIES.md'
 OUTPUTS=[JSON_PATH,FILES_PATH,TREE_PATH]
 def plural(n,a,b,c):return str(n)+' '+(a if n%10==1 and n%100!=11 else b if n%10 in [2,3,4] and n%100 not in [12,13,14] else c)
-def table(headers,rows):
-    n=len(headers);weights={2:[330,670],3:[650,175,175]}.get(n,[1000//n]*n)
-    return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{escape(h)}</th>' for h,w in zip(headers,weights))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
+def table(headers,rows,widths=None):
+    import html
+    if len(headers)==2:
+        widths=[330,670]
+    elif len(headers)==3:
+        widths=[250,250,500]
+    else:
+        widths=widths or [None]*len(headers)
+    if headers in (['Файл','Назначение'],['Каталог','Назначение']):
+        headers=['Путь','Назначение']
+    cells=[]
+    for label,width in zip(headers,widths):
+        size=f' width="{width}"' if width else ''
+        cells.append(f'<th{size} align="left">{html.escape(label)}</th>')
+    lines=['<table width="100%"><thead><tr>'+''.join(cells)+'</tr></thead><tbody>']
+    for row in rows:
+        cells=[]
+        for value in row:
+            alignment='right' if value.strip().isdecimal() else 'left'
+            cells.append(f'<td align="{alignment}" valign="top">{value}</td>')
+        lines.append('<tr>'+''.join(cells)+'</tr>')
+    lines.append('</tbody></table>')
+    return '\n'.join(lines)+'\n'
+
 def outputs():
     raw=subprocess.check_output(['git','ls-files','-z','--cached','--others','--exclude-standard'],cwd=ROOT)
     files=sorted({x.decode() for x in raw.split(b'\0') if x and (ROOT/x.decode()).is_file()}|set(OUTPUTS))
@@ -21,7 +42,7 @@ def outputs():
     previous={}
     old=ROOT/FILES_PATH
     if old.exists():
-        for p,description in re.findall(r'<tr><td>.*?<code>(.*?)</code>.*?</td><td>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p]=description
+        for p,description in re.findall(r'<tr><td\b[^>]*>.*?<code>(.*?)</code>.*?</td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p]=description
     def purpose(name):
         if name in previous:return previous[name]
         exact={'.editorconfig':'Единые кодировка, окончания строк и правила пробелов.','tools/refresh_repository_catalog.py':'Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.',JSON_PATH:'Машинный реестр всех файлов Git и прямых количеств каталогов.',FILES_PATH:'Полный перечень файлов Git с назначением каждой записи.',TREE_PATH:'Полное дерево каталогов и правила подсчёта.'}
@@ -79,7 +100,9 @@ def outputs():
                 display=re.sub(r'alt="[^"]*"','alt="Структура проекта: '+fc+', '+dc+'"',display)
                 returned=next((line for line in oldblock.splitlines() if '↑ К разделам' in line),'[↑ К разделам](#разделы)')
                 links=f'[Все файлы и назначения]({FILES_PATH}) · [Все каталоги]({TREE_PATH}) · [Машинный реестр]({JSON_PATH})'
-                body='\n'+display+'\n\n**'+fc+' · '+dc+'.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.\n\n<details>\n<summary><strong>📂 Все каталоги и корень · строк: '+str(len(rows))+'</strong></summary>\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])+'\n</details>\n\n'+links+'\n\n'+returned+'\n'+tail
+                intro = oldblock.lstrip().split('\n\n',1)[0]
+                if intro.startswith('<'):intro='Главные точки входа и каталоги показывают, где искать код приложения, конфигурацию и документацию.'
+                body='\n'+intro+'\n\n'+display+'\n\n**'+fc+' · '+dc+'.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.\n\n<details>\n<summary><strong>📂 Все каталоги и корень · строк: '+str(len(rows))+'</strong></summary>\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])+'\n</details>\n\n'+links+'\n\n'+returned+'\n'+tail
                 result['README.md']=readme[:found.end()]+body+readme[end:]
     return result
 def main():

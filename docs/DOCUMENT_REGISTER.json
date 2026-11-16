@@ -19,7 +19,7 @@
     },
     {
       "path": "docs/API.md",
-      "sha256": "0d98dd9d696896f8c8b7a11b879c9faa5187481fb4a0055ec37716a0cb6b4b38"
+      "sha256": "9969cdc0d8dcee2af27af039e4364b3eaf7f14b6bb1fbe93019fbbbc69e4146c"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -43,11 +43,19 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "sha256": "c07b915a34c0284184462b3107e6083a89259290423e19dc07ada72a95e6159c"
+      "sha256": "9fb62f74824c2332bc3638fdaafeb6fbf42f38a49b1cd96d8e359f505da31db4"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
       "sha256": "741b72abd3dcba1aab8e832302d9e6b2691886c2b69e120d7f29107160634804"
+    },
+    {
+      "path": "docs/assets/technologies-mobile.svg",
+      "sha256": "fde9e4906d883bc9514464683d1f33ff434790d94df78ba43a7580e1771cfefb"
+    },
+    {
+      "path": "docs/assets/technologies.svg",
+      "sha256": "10962b8f962c4dffc6e910d780210985545bc304dcc4c62aeb4a334117b61066"
     },
     {
       "path": "docs/assets/wdsr/dzen.svg",
@@ -87,7 +95,7 @@
     },
     {
       "path": "docs/DATABASE.md",
-      "sha256": "1b12b79035aa040cd71ab366caf25cbde602d04aa251dde6d0221f8f693cb64f"
+      "sha256": "a431a394033e5dcdc41148d401d866f7e84c3a7c476b09fc045e14e31d5ab1d4"
     },
     {
       "path": "docs/DEMO.md",
@@ -95,23 +103,23 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "sha256": "085a36d7888667661d162abe0e6627d7f5866c0917f9bb959121866803e69533"
+      "sha256": "a0fa4164165a837c6efbcefb164e3498efcc61a95474a7a374b7739d3bf17c4a"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "sha256": "9b423815336bd551f678c09bd70d9f9bb30eaa4c8c2b4b562eca25858000d095"
+      "sha256": "833d5bc9de10d8ad4de577b80a3178c31fa5cec03d331517e197744e8edeb7fa"
     },
     {
       "path": "docs/GIT_DIRECTORIES.md",
-      "sha256": "1dda5cf13ce6e5f528a64b65ab459d1294b682052c7f39b3a69f961dcf32242f"
+      "sha256": "ea3f9b1c08a37d466de16a80e2dfc345b046af87a1554e3686df4df5ca207226"
     },
     {
       "path": "docs/GIT_FILES.md",
-      "sha256": "67e7051a2f99f98a3ac07473e1c18bd0ada640f844859a9b1263086906d3498b"
+      "sha256": "b6c51c01b7da6660824d056fdf849ef658d086abdf67a6cdfde5394b9f5e3974"
     },
     {
       "path": "docs/INDEX.md",
-      "sha256": "df0a8c0664d1becc277456f79d0bd93af3f76fddd97f98abd9d4033502864cc0"
+      "sha256": "4567f099156a5f2f1a28c9775d2fd5f592917b43c93e40d3c3afad031da6ef3d"
     },
     {
       "path": "docs/INSTALL.md",
@@ -119,19 +127,19 @@
     },
     {
       "path": "docs/OBJECT_FIELDS.md",
-      "sha256": "4c81fc4d65e271868ce24acec4201c34ba492e7cb9ea2a88665a9377bb3dbfc9"
+      "sha256": "a2fe344af55184a3a925c2fa25d9742a9ccdfd708e852dd675c9b18bd6e51143"
     },
     {
       "path": "docs/ROUTES.md",
-      "sha256": "fe76f5bf51c1ecdfb1f5cc810cf751f156dc15b4178cea5846816becc07cdbdf"
+      "sha256": "dd977b5ea078b5547b7c818fa23b5dfe8ee41e8db664868d5fc055f5c08ca79f"
     },
     {
       "path": "docs/SCREENSHOTS.md",
-      "sha256": "a8a97dee6213891b4597ed22606cf7fd025cb2936df8460e0fa768d65f72510e"
+      "sha256": "548c7fa95cb0dffd2193e469acce82314eda957bdbd1ac9c36b6eed12db84e53"
     },
     {
       "path": "docs/SOURCE_COMPONENTS.md",
-      "sha256": "fb1f3bb564d12471cfbeb26318ad7a92bf4635b05897b41b12edf6e91fd41314"
+      "sha256": "56a03b47e2bb11c74bcd476bb2820bc74da5675e626284f67ffa270a1a372737"
     },
     {
       "path": "docs/THIRD_PARTY.md",
@@ -151,7 +159,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "d22313f393e58f4094508b76a0e2cbabf47e1f7443d63555f0c81f24e8e6b7be"
+      "sha256": "d85518d198d51d30d9a2dede4e2b371c1f9b4a3853d60158117e68432b49e212"
     },
     {
       "path": "VERSION",
