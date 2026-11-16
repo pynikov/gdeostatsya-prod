@@ -30,13 +30,13 @@
 Прикладной обработчик может вернуть более короткую форму `{"error":"Необходима авторизация"}`. Проверяйте HTTP-статус и поле `error`, а не наличие одинакового набора ключей у всех обработчиков.
 
 <table width="100%"><thead><tr><th width="330" align="left">Статус</th><th width="670" align="left">Причина</th></tr></thead><tbody>
-<tr><td align="right" valign="top"><code>200</code></td><td align="left" valign="top">Успешное чтение; пустой список допустим. Ошибка подсказок имеет отдельно описанное поведение.</td></tr>
-<tr><td align="right" valign="top"><code>400</code></td><td align="left" valign="top">Нет обязательного идентификатора или вида запроса; неверный формат, массив вместо строки, слишком длинное значение или страница больше 1000.</td></tr>
-<tr><td align="right" valign="top"><code>401</code></td><td align="left" valign="top">Нет необходимой сессии гостя или собственника. Публичные подсказки и отзывы по <code>property_id</code> доступны без входа.</td></tr>
-<tr><td align="right" valign="top"><code>403</code></td><td align="left" valign="top">Недостаточная роль, чужая заявка или переписка, операция изменения либо закрытое удаление.</td></tr>
-<tr><td align="right" valign="top"><code>404</code></td><td align="left" valign="top">Неизвестный адрес, закрытый служебный ресурс или отсутствующая заявка при чтении карточки.</td></tr>
-<tr><td align="right" valign="top"><code>405</code></td><td align="left" valign="top">Метод не поддержан обработчиком, включая <code>HEAD</code> у части адресов. Запись может быть отклонена раньше с <code>403</code>.</td></tr>
-<tr><td align="left" valign="top"><code>500</code> / <code>503</code></td><td align="left" valign="top">Ошибка обработки или недоступность конфигурации/хранилища. При отсутствии закрытой конфигурации возможен текстовый <code>503</code>; он не является успешным JSON-результатом.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>200</code></td><td align="left" valign="top" width="67%">Успе<wbr>шное чтение; пустой список допу<wbr>стим. Ошибка подска<wbr>зок имеет отде<wbr>льно опи<wbr>санное пове<wbr>дение.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>400</code></td><td align="left" valign="top" width="67%">Нет обя<wbr>зате<wbr>льного иде<wbr>нти<wbr>фика<wbr>тора или вида запроса; неве<wbr>рный формат,<wbr> массив вместо строки,<wbr> слишком длинное зна<wbr>чение или стра<wbr>ница больше 1000.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>401</code></td><td align="left" valign="top" width="67%">Нет нео<wbr>бхо<wbr>димой сессии гостя или собс<wbr>тве<wbr>нника. Публи<wbr>чные подска<wbr>зки и отзывы по <code>prope<wbr>rty_<wbr>id</code> досту<wbr>пны без входа.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>403</code></td><td align="left" valign="top" width="67%">Недо<wbr>ста<wbr>точная роль,<wbr> чужая заявка или пере<wbr>писка,<wbr> опе<wbr>рация изме<wbr>нения либо закры<wbr>тое уда<wbr>ление.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>404</code></td><td align="left" valign="top" width="67%">Неи<wbr>зве<wbr>стный адрес,<wbr> закры<wbr>тый слу<wbr>жебный ресурс или отсу<wbr>тству<wbr>ющая заявка при чтении карто<wbr>чки.</td></tr>
+<tr><td align="right" valign="top" width="33%"><code>405</code></td><td align="left" valign="top" width="67%">Метод не подде<wbr>ржан обра<wbr>ботчи<wbr>ком,<wbr> включая <code>HEAD</code> у части адресов. Запись может быть откло<wbr>нена раньше с <code>403</code>.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>500</code> / <code>503</code></td><td align="left" valign="top" width="67%">Ошибка обра<wbr>ботки или недо<wbr>сту<wbr>пность конфи<wbr>гурации/хра<wbr>нилища. При отсу<wbr>тствии закры<wbr>той конфи<wbr>гурации возмо<wbr>жен тексто<wbr>вый <code>503</code>; он не явля<wbr>ется успе<wbr>шным JSON-резу<wbr>льтатом.</td></tr>
 </tbody></table>
 
 ## Канонические адреса страниц

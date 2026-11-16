@@ -1,4 +1,5 @@
 """Пересчёт текущего дерева Git: файлы, каталоги и назначения; без доступа к серверу."""
+from table_layout import responsive_tables
 from pathlib import Path,PurePosixPath
 from html import escape
 from urllib.parse import quote
@@ -42,7 +43,7 @@ def outputs():
     previous={}
     old=ROOT/FILES_PATH
     if old.exists():
-        for p,description in re.findall(r'<tr><td\b[^>]*>.*?<code>(.*?)</code>.*?</td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p]=description
+        for p,description in re.findall(r'<tr><td\b[^>]*>.*?<code>(.*?)</code>.*?</td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p.replace('<wbr>','')]=description
     def purpose(name):
         if name in previous:return previous[name]
         exact={'.editorconfig':'Единые кодировка, окончания строк и правила пробелов.','tools/refresh_repository_catalog.py':'Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.',JSON_PATH:'Машинный реестр всех файлов Git и прямых количеств каталогов.',FILES_PATH:'Полный перечень файлов Git с назначением каждой записи.',TREE_PATH:'Полное дерево каталогов и правила подсчёта.'}
@@ -108,7 +109,9 @@ def outputs():
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args();bad=[]
     for name,text in outputs().items():
-        target=ROOT/name;wanted=text.encode()
+        target=ROOT/name
+        if name.endswith('.md'):text=responsive_tables(text)
+        wanted=text.encode()
         if a.check:
             if not target.exists() or target.read_bytes()!=wanted:bad.append(name)
         else:target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(wanted)

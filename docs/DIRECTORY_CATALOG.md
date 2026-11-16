@@ -3,7 +3,7 @@
 Прямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.
 
 <table width="100%"><thead><tr><th width="550" align="left">Каталог</th><th width="150" align="left">Файлов напрямую</th><th width="150" align="left">Подкаталогов напрямую</th><th width="150" align="left">Файлов рекурсивно</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">595</td></tr>
+<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">596</td></tr>
 <tr><td align="left" valign="top"><code>.github</code></td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">2</td></tr>
 <tr><td align="left" valign="top"><code>.github/workflows</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td></tr>
 <tr><td align="left" valign="top"><code>database</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td></tr>
@@ -16,7 +16,7 @@
 <tr><td align="left" valign="top"><code>docs/assets/wdsr</code></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td><td align="right" valign="top">9</td></tr>
 <tr><td align="left" valign="top"><code>docs/licenses</code></td><td align="right" valign="top">4</td><td align="right" valign="top">0</td><td align="right" valign="top">4</td></tr>
 <tr><td align="left" valign="top"><code>screenshots</code></td><td align="right" valign="top">48</td><td align="right" valign="top">0</td><td align="right" valign="top">48</td></tr>
-<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td><td align="right" valign="top">9</td></tr>
+<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">10</td><td align="right" valign="top">0</td><td align="right" valign="top">10</td></tr>
 <tr><td align="left" valign="top"><code>web</code></td><td align="right" valign="top">13</td><td align="right" valign="top">10</td><td align="right" valign="top">431</td></tr>
 <tr><td align="left" valign="top"><code>web/admin</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td></tr>
 <tr><td align="left" valign="top"><code>web/api</code></td><td align="right" valign="top">8</td><td align="right" valign="top">0</td><td align="right" valign="top">8</td></tr>
