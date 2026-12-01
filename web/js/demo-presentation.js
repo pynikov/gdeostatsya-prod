@@ -21,7 +21,7 @@
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&dialog.open)dialog.close();});
   dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();});
   dialog.querySelector('a')?.addEventListener('click',remember);
-  if(!acknowledged){if(document.visibilityState==='visible')open();else document.addEventListener('visibilitychange',()=>{if(!acknowledged&&!dialog.open&&document.visibilityState==='visible')open();},{once:true});}
+  if(!acknowledged && !document.querySelector('script[src$="/project-notice.js"]')){if(document.visibilityState==='visible')open();else document.addEventListener('visibilitychange',()=>{if(!acknowledged&&!dialog.open&&document.visibilityState==='visible')open();},{once:true});}
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

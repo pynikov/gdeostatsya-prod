@@ -99,4 +99,5 @@ include __DIR__ . '/includes/header.php';
     </main>
 
     <!-- Подвал -->
+<script src="/js/project-notice.js" defer></script>
 <?php include __DIR__ . '/includes/footer.php'; ?>

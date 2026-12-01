@@ -17,7 +17,7 @@ $presentationKeywords='ГдеОстаться, каталог гостиниц, 
 <meta property="og:description" content="<?=gde_e($presentationDescription)?>">
 <meta property="og:url" content="<?=gde_e(rtrim(BASE_URL,'/').'/')?>">
 <link rel="stylesheet" href="/css/demo-presentation.css?v=20261108-1">
-<script src="/js/demo-presentation.js?v=20261108-1" defer></script>
+<script src="/js/demo-presentation.js?v=20261201-notice" defer></script>
 <?php endif; ?>
 </head><body<?= $uiApp ? ' class="gde-app"' : '' ?>>
 <?php if($presentationHome): ?>
